@@ -393,3 +393,72 @@ _(Superseded by the SMMA decision. Use this plan only as a side track that suppo
 
 ### Gaps
 - I found no sourced benchmarks for UGC flat-fee or retainer rates paid by TikTok Shop sellers, for typical time to 1,000 or 5,000 followers, or for digital-product conversion rates from TikTok traffic. The plan's targets are illustrative.
+
+---
+
+## Q12. E-commerce brands as SMMA clients: who hires outside short-form and TikTok Shop help, what they pay, how to find and pitch them, and how GMV-based deals work
+
+### Takeaway
+**TikTok Shop sellers and Shopify DTC brands are good SMMA clients** because their growth depends on a steady supply of short-form creative and on managing affiliate creators. Affiliates drive ~42% of US TikTok Shop GMV, Shop ads are forced through GMV Max, and Meta CPMs are rising, so creative volume matters. Market rates run from **~$150–$300 per UGC video** to **$2k–$15k/mo retainers**, with **hybrid deals of $2k–$8k plus 3–8% of GMV** the most common for TikTok Shop agencies. Pure GMV-commission deals (10–25%) are usually only offered to shops already doing $500k+/mo. A realistic entry offer for this founder is a **$1k–$2k paid content pilot**, moving to a **$2k–$4k/mo retainer**, then a **hybrid retainer plus a share of attributable GMV**. Three or four retainer clients reach the $8.5k/mo goal.
+
+### Cited Findings
+**Market pricing**
+- TikTok Shop agency pricing falls into three models: a flat retainer, a percentage of GMV, or a hybrid. Flat retainers run from ~$2k–$3k at the low end to $3k–$15k/mo for full service, and up to ~$40k for large brands. **The hybrid is most common, at $2k–$8k retainer plus 3–8% of GMV.** Commission-only deals (10–25% of GMV) are generally for shops doing $500k+/mo. — [MarketerHire](https://marketerhire.com/blog/tiktok-shop-marketing-agency); [Top Growth Marketing](https://topgrowthmarketing.com/best-tiktok-shop-agencies/); [SocialTale](https://socialtale.co/blog/how-much-does-tiktok-shop-agency-cost); [Mada](https://wearemada.com/resources/tiktok-shop-agency-cost/) (agency-published, search-summary attribution)
+- **Sliding GMV scale** (one guide): 12–15% under $50k/mo GMV, falling to 5–8% above $500k. Other sources cite 3–15% or 10–30%. — [z.media](https://www.z.media/insights/how-to-choose-a-tiktok-shop-agency); [FactoryJet](https://factoryjet.com/blog/tiktok-shop-fees-and-agency-cost-2026) (search-summary attribution)
+- **Contract details that matter:**
+  - Whether the percentage applies to **total shop GMV or only agency-driven GMV**, and whether it is gross or net of returns.
+  - Agency fees sit on top of ad spend, creator samples and any ad-management fee.
+  - One consultancy recommends charging a percentage only on products that clear a minimum contribution margin, for example $7,500 retainer plus 4% of eligible GMV. Its example: a $5,000 retainer needs ~321 extra orders/month at a $40 AOV to break even.
+  - — [FiveX](https://fivex.com/blog/tiktok-shop-agency-pricing-profit-control)
+- **UGC rates (2026):**
+  - Beginners ~$50–$200 per video; mid-tier $200–$500; established creators with ad-performance proof $1,000–$3,000+.
+  - Median ~$175 (Influee); average ~$198 (Billo/DesignRevision); average paid collaboration on Collabstr $154.
+  - Paid-ad usage rights add 25–40% for 6–12 months; whitelisting or Spark Ads access adds 30–50%.
+  - Creator retainers run ~$4k–$8k/mo for 4–12 deliverables.
+  - **AI UGC costs ~$5–$25 per video**, which sets a price floor for commodity content.
+  - — [Influee](https://influee.co/blog/ugc-price); [Storika](https://www.storika.ai/guides/ugc-creator-rates-per-video-2026); [Spark UGC](https://www.sparkugc.com/resources/ugc-creator-rates-2026); [Okara](https://okara.ai/blog/ugc-rates) (marketplace and vendor sources)
+
+**Why these brands need outside help** (from earlier sections)
+- Affiliate content drives ~42% of US TikTok Shop GMV. — [z.media](https://www.z.media/insights/tiktok-shop-statistics-2026)
+- GMV Max is mandatory for Shop ads. — [TikTok Seller University](https://seller-us.tiktok.com/university/essay?knowledge_id=5167814973818679&lang=en)
+- US Meta CPM was ~$14.80 in Q1 2026, up 11% YoY (single source). — [Ecosire](https://ecosire.com/blog/shopify-dropshipping-guide-2026)
+- Misleading health and before/after claims cost Account Health points, so compliant creative is a selling point. — [FBAXtreme](https://fbaxtreme.com/tiktok-shop-seller-guide)
+
+**Finding leads**
+- **Charm.io** is a database of e-commerce brands and TikTok Shops, filterable by growth score and ad count, with contact data. — [G2: Charm.io](https://www.g2.com/products/charm-io/discuss)
+- **FastMoss** ($29 for the first month, then $49/mo) and **Kalodata** show shops' GMV trends and creator counts. — [FastMoss](https://www.fastmoss.com/blog/fastmoss-vs-kalodata-pricing/)
+- **Hubfluence** ($149/mo) is an affiliate-outreach platform for TikTok Shop brands and agencies. — [Hubfluence](https://www.hubfluence.io/?via=makerhunt)
+- TikTok Shop's **Affiliate Center** is free for sellers to recruit creators.
+- TikTok limits outreach DMs to ~50/day. — [Helium 10](https://www.helium10.com/blog/how-to-easily-find-tiktok-influencers-for-your-brand-in-2025/)
+- A creator bound to a seller's shop has **no follower minimum**, so the founder can post as an official or marketing creator on a client's shop. — [KolSprite](https://www.kolsprite.com/blog/tiktok-shop-affiliate-creator-eligibility-us)
+
+**Compliance**
+- Creators must disclose material connections. The FTC's Consumer Review Rule bans fake reviews and bought engagement, with penalties up to $53,088 per violation. — [Arnold & Porter](https://www.arnoldporter.com/en/perspectives/blogs/consumer-products-and-retail-navigator/2026/01/ftc-warning-letters-over-consumer-review-rule)
+
+### Inferences
+- **Best-fit clients**, in priority order:
+  1. **TikTok Shop sellers doing ~$10k–$200k/mo GMV** with few creator videos, or GMV that has flattened. Find them in FastMoss, Kalodata or Charm.
+  2. **Shopify DTC brands spending on Meta or TikTok ads** that need a steady flow of fresh creatives.
+  3. **Amazon brands launching on TikTok Shop.**
+- **Clients to avoid:** dropshippers and tiny POD or Etsy shops. With 10–20% net margins they cannot sustain retainers and tend to churn.
+- **Offer ladder for this founder:**
+  1. **Paid pilot:** 8–12 hook-tested short videos for $1k–$2k. This prices near the market's ~$150–$300/video with editing and hook variants included.
+  2. **"Content engine" retainer:** 20–30 videos/mo plus posting, Spark Ads codes and a performance report, at $2k–$4k/mo.
+  3. **TikTok Shop growth retainer:** affiliate recruitment and samples, GMV Max creative feed, and LIVE support, at $2k–$5k plus 3–8% of **attributable, net-of-returns** GMV.
+  - Add AI automations as upsells, for example creator-outreach sequences and sample-tracking dashboards.
+- **Designing a GMV-share deal:**
+  - Measure only what is attributable: the agency's creator and affiliate codes, agency-managed Spark or GMV Max campaigns, and content IDs.
+  - Calculate the share net of refunds, with a monthly minimum retainer, and cap or slide the percentage as GMV grows.
+  - Require read access to Seller Center data.
+  - Avoid commission-only deals until the founder has cash reserves and the shop already has volume.
+- **How to pitch:**
+  - Pick shops with rising GMV but thin creative.
+  - Send a short Loom teardown of their top product's content, or 1–2 spec videos, plus a pilot offer.
+  - Use the founder's own affiliate account (Q11) as proof of results.
+  - Follow CAN-SPAM for cold email (physical address, opt-out link) and avoid automated texts (TCPA).
+- **Path to the goal:** 3–4 clients at $2k–$3k/mo, or 2 hybrid clients with meaningful GMV share, gets to ~$8.5k/mo. AI UGC at $5–$25/video means the agency must sell strategy, hook testing and real human product demos, not raw video volume.
+
+### Gaps
+- I found no independent survey of what small TikTok Shop or Shopify sellers actually pay outside agencies. All pricing comes from agencies, marketplaces or vendors.
+- I found no data on client churn or contract length for TikTok Shop agencies.
+- I could not verify Charm.io pricing or data accuracy.
