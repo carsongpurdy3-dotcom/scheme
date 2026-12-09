@@ -56,7 +56,7 @@ content and uses AI tools, so this business matches their skills.
 - Still to decide: product categories to focus on, final pricing, agency name, lead tools.
 
 ## Status
-- Phase: **Launch prep for SMMA** (Dec 2026). Research is wrapping up, with SMMA as the focus.
+- Phase: **Launch prep** (Dec 2026). Agent team and launch kit are ready; next is Phase 0 in `playbook/LAUNCH.md` (name, categories, accounts, site).
 - Research notes: `research_notes/Online marketing business paths/`
 - Report: `reports/Online marketing business paths.md`
 
