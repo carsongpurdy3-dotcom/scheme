@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agency HQ</title>
-<meta name="claude:search" content="A sales pipeline board and planner for a short-form video agency. Track leads for online brands, local businesses and creators through columns from new to retainer, see signed monthly revenue against a goal meter, model the client mix, work a launch checklist and draft outreach with Claude. Black slate-style header with a segmented revenue bar over a white kanban board, like a lightweight CRM.">
+<meta name="claude:search" content="A sales pipeline board and planner for a short-form video agency. Track leads for online brands, local businesses and creators through columns from new to retainer, see signed monthly revenue against a goal meter, model the client mix, work a launch checklist, import researched lead lists and draft outreach with Claude. Black slate-style header with a segmented revenue bar over a white kanban board, like a lightweight CRM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -66,6 +66,8 @@ nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visibl
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;color:#fff}
 .t-brand{background:var(--c-brand)}.t-local{background:var(--c-local)}.t-creator{background:var(--c-creator)}
 .empty{color:var(--mute);font-size:14px;padding:8px 4px}
+.imp{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;border:2px solid var(--ink);border-radius:10px;padding:12px 16px;margin-bottom:16px}
+.imp[hidden]{display:none}
 .note{font-size:14px;color:var(--mute);margin-top:10px}
 .closed{margin-top:14px;font-size:14px;color:var(--mute)}
 dialog{border:0;border-radius:12px;padding:0;width:min(680px,94vw);max-height:92vh;background:var(--bg);color:var(--ink)}
@@ -144,6 +146,7 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
       <input id="q" type="search" placeholder="Search name, category, notes" aria-label="Search leads">
       <button class="btn" id="add">Add lead</button>
     </div>
+    <div class="imp" id="imp" hidden><span id="imptxt"></span><button class="btn" id="impgo">Add them to the board</button></div>
     <div class="board" id="board"></div>
     <div class="closed" id="closed"></div>
   </section>
@@ -242,7 +245,7 @@ let leads=lsGet(LS,[]),done=lsGet(LC,{}),mode='connecting',db=null,cur=null;
 let filt={seg:'all',city:'',q:''};
 let plan=lsGet(LP,{brand:[2,2500],local:[3,1000],creator:[2,1000],reply:5,call:40,close:30});
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2600)}
-function setMode(m){mode=m;$('#sync').textContent=m==='cloud'?'Synced. Changes save automatically and Claude can read your pipeline.':m==='browser'?'Saving in this browser only. Open this page on claude.ai while signed in to sync.':'Connecting…'}
+function setMode(m){mode=m;setTimeout(()=>renderImport&&renderImport(),0);$('#sync').textContent=m==='cloud'?'Synced. Changes save automatically and Claude can read your pipeline.':m==='browser'?'Saving in this browser only. Open this page on claude.ai while signed in to sync.':'Connecting…'}
 
 function renderTop(){
  const s=leads.filter(signed),mrr=s.reduce((a,l)=>a+val(l),0);
@@ -298,7 +301,14 @@ function renderLaunch(){
   return `<div class="phase"><h3>${name}<span>${dn} of ${k.length}</span></h3>${items.map((t,i)=>`<label class="check${done[k[i]]?' done':''}"><input type="checkbox" data-k="${k[i]}"${done[k[i]]?' checked':''}><span>${esc(t)}</span></label>`).join('')}</div>`}).join('');
  $('#lprog').style.width=(all?d/all*100:0)+'%';
 }
-function render(){renderTop();renderBoard()}
+let research=[];
+function renderImport(){
+ if(mode==='connecting'||!research.length){$('#imp').hidden=true;return}
+ const have=new Set(leads.map(l=>l.id));const miss=research.filter(r=>!have.has(r.id));
+ $('#imp').hidden=!miss.length;
+ if(miss.length){const c={};miss.forEach(m=>{c[m.segment]=(c[m.segment]||0)+1});$('#imptxt').textContent=`${miss.length} researched lead${miss.length===1?'':'s'} ready: `+Object.entries(c).map(([k,v])=>`${v} ${(SEG[k]?.label||k).toLowerCase()}`).join(', ')+'.'}
+}
+function render(){renderTop();renderBoard();renderImport()}
 
 async function saveLead(l){
  l.updated=today();
@@ -327,6 +337,13 @@ document.addEventListener('click',e=>{
  const c=e.target.closest('.card');if(c){openLead(leads.find(l=>l.id===c.dataset.id));return}
  const ch=e.target.closest('.chip');if(ch){filt.seg=ch.dataset.seg;document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b===ch));renderBoard();return}
  const st=e.target.closest('.step button');if(st){const s=st.dataset.s;plan[s][0]=Math.max(0,Math.min(30,plan[s][0]+Number(st.dataset.d)));st.parentNode.querySelector('output').textContent=plan[s][0];calcPlan()}
+});
+$('#impgo').addEventListener('click',async()=>{
+ const b=$('#impgo');if(b.disabled)return;b.disabled=true;
+ const have=new Set(leads.map(l=>l.id));const miss=research.filter(r=>!have.has(r.id));
+ if(mode==='cloud'&&db){let n=0;for(const r of miss){try{await db.collection('leads').doc(r.id).set({...r,updated:today()});n++;b.textContent=`Adding ${n} of ${miss.length}…`}catch(e){toast('Stopped: could not save. Try again.');break}}}
+ else{miss.forEach(r=>leads.push({...r}));lsSet(LS,leads)}
+ b.disabled=false;b.textContent='Add them to the board';render();toast('Leads added');
 });
 $('#city').addEventListener('change',e=>{filt.city=e.target.value;renderBoard()});
 $('#q').addEventListener('input',e=>{filt.q=e.target.value;renderBoard()});
@@ -362,6 +379,7 @@ $('#aicopy').addEventListener('click',async()=>{try{await navigator.clipboard.wr
 function route(){const v=(location.hash.slice(1)||'pipeline');const ok=['pipeline','plan','launch'].includes(v)?v:'pipeline';document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+ok);document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===ok)&&a.setAttribute('aria-current','page'))}
 window.addEventListener('hashchange',route);
 route();render();renderPlan();renderLaunch();setMode('connecting');
+fetch('leads.json').then(r=>r.ok?r.json():[]).then(a=>{research=Array.isArray(a)?a.filter(x=>x&&typeof x.id==='string'&&x.brand):[];renderImport()}).catch(()=>{});
 
 (async()=>{
  const use=window.claude?.use;if(!use){setMode('browser');return}
