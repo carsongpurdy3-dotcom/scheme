@@ -37,25 +37,57 @@ updates the "Decisions log" when a decision is made.
 - Be concrete: give next actions, tools with prices, scripts and templates.
 
 ## Chosen path
-**Social media marketing agency (SMMA).** The founder sells, makes short-form
-content and uses AI tools, so this business matches their skills.
-- **Clients: e-commerce brands, especially TikTok Shop sellers** doing about
-  $10k–$200k/month in sales, and Shopify DTC brands that need fresh ad creatives.
-  Avoid dropshippers and small Etsy/print-on-demand shops: their margins are too
-  thin for retainers.
-- **Core service:** short-form video for TikTok and Reels (UGC-style videos,
-  product demos, hook testing) plus TikTok Shop content strategy. Add-ons may include
-  creator/affiliate management, paid ad creatives and AI automations.
-- **Working offer ladder** (from research, to be validated):
-  1. Paid pilot: $1k–$2k for 8–12 videos.
-  2. Monthly retainer: $2k–$4k.
-  3. Hybrid deal: retainer plus 3–8% of sales the agency can be credited with.
-  3–4 clients reach the $8.5k/month goal.
-- **Positioning:** AI can make cheap videos, so sell strategy, testing and results,
+**A short-form video and social media agency with three client segments.** The
+founder sells, films, edits and uses AI tools. All three segments need a steady
+stream of short-form video, so one production engine serves them all. The brand is
+one studio, with a separate offer and outreach approach for each segment.
+
+### Segment A: online brands (e-commerce and TikTok Shop)
+- **Who:** TikTok Shop and Shopify brands doing about $10k–$200k/month. Categories:
+  **beauty and skincare** (primary) and **home and kitchen** (secondary). Avoid
+  dropshippers, tiny Etsy/POD shops, and supplements/health products (FTC claim risk).
+- **What we sell:** UGC-style product videos, demos, hook testing, TikTok Shop
+  content strategy.
+- **Price ladder:** $1,500 pilot (10 videos) → $2,500–$4,000/month retainer →
+  later, a hybrid with 3–8% of sales we can trace.
+- **Role:** the biggest deals. 3–4 clients could reach the income goal alone.
+
+### Segment B: local businesses
+- **Who:** businesses with good margins and visual services: med spas, salons and
+  barbers, gyms and studios, restaurants, dentists, home services (remodeling,
+  landscaping, detailing).
+- **What we sell:** monthly short-form content (filmed on-site or from their footage),
+  posting and basic account management, plus optional review requests and lead
+  follow-up automations.
+- **Price ladder:** $500 starter month (8 videos) → $1,000–$1,500/month retainer.
+- **Role:** the **fastest first cash**. Walk-ins and local DMs close quickly, and
+  each client becomes a case study.
+
+### Segment C: creators
+- **Who:** creators and coaches with an audience (roughly 10k–500k followers) who
+  are short on editing time: podcasters, YouTubers, coaches, educators.
+- **What we sell:** editing, turning long videos and podcasts into clips, thumbnails
+  and captions, posting, and help packaging the creator's media kit for brand deals.
+- **Price ladder:** $50–$150 per short, or $600–$2,000/month packages.
+- **Role:** steady recurring work that builds editing volume and portfolio. Creators
+  can also refer brands.
+
+### How the three fit together (the edge)
+- **One production system:** the same briefs, editing templates and testing method
+  for every segment.
+- **They feed each other:** local case studies prove results to brands; creators
+  can be cast in brand UGC; brand deals can go to creator clients.
+- **Run all three for the first 30–45 days, then double down** on the segment with
+  the best close rate and margin (`playbook/LAUNCH.md` has the weekly split and the
+  scorecard).
+- **Positioning:** AI makes cheap videos, so we sell strategy, testing and results,
   not just video volume.
-- **Product categories:** (1) **beauty and skincare** (primary), (2) **home and kitchen**
-  (secondary). Avoid supplements and health products for now (FTC claim risk).
-- Still to decide: agency name (shortlist in progress), final pricing after first calls, lead tools.
+- **Income math (example, not a guarantee):** 2 online brands × $2,500 + 3 local ×
+  $1,000 + 2 creators × $1,000 = **$10,000/month** (about $120k/year before costs).
+
+### Still to decide
+- Agency name, the founder's city/region for local outreach, final pricing after the
+  first sales calls, lead tools.
 
 ## Status
 - Phase: **Launch prep** (Dec 2026). Agent team and launch kit are ready; next is Phase 0 in `playbook/LAUNCH.md` (name, categories, accounts, site).
@@ -72,3 +104,6 @@ content and uses AI tools, so this business matches their skills.
   businesses).
 - 2026-12-09: **Categories chosen: beauty/skincare (primary), home/kitchen (secondary).**
   The founder delegated launch decisions to Claude and the agents.
+- 2026-12-09: **Expanded to three client segments: online brands, local businesses
+  and creators**, under one agency brand with one production system. Re-evaluate
+  focus after 30–45 days using close rate and margin.
