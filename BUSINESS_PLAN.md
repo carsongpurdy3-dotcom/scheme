@@ -36,10 +36,21 @@ updates the "Decisions log" when a decision is made.
   founder sued or banned.
 - Be concrete: give next actions, tools with prices, scripts and templates.
 
+## Chosen path
+**Social media marketing agency (SMMA).** The founder sells, makes short-form
+content and uses AI tools, so this business matches their skills.
+- Core service: short-form content and social media management for small businesses.
+  Add-ons may include UGC, paid ads and AI automations (lead follow-up, chatbots).
+- Still to decide: niche, offer and price, outreach channel, agency name.
+
 ## Status
-- Phase: **Research**, comparing business models (Dec 2026).
+- Phase: **Launch prep for SMMA** (Dec 2026). Research is wrapping up, with SMMA as the focus.
 - Research notes: `research_notes/Online marketing business paths/`
 - Report: `reports/Online marketing business paths.md`
 
 ## Decisions log
 - 2026-12-09: Started research on agency, AI services, e-commerce and creator models.
+- 2026-12-09: **Founder chose the social media marketing agency (SMMA) path.** Other
+  research areas are kept only where they support the agency: UGC and video services,
+  AI automation upsells, personal-brand content for lead generation, and freelance
+  platforms as a source of early clients.
