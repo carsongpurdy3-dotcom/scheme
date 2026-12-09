@@ -116,7 +116,7 @@ said "not now."
 ## Reply handling
 | They say | You say |
 |---|---|
-| "How much?" | Give the starter price for their segment straight (brands: $1,500 pilot; local: $500 starter month; creators: $600/month or per clip), then: "Most brands start with the pilot to see if the videos sell before committing." |
+| "How much?" | Give the starter price for their segment straight (brands: $1,500 pilot; local: $500 starter month; creators: $600/month or per clip), then: "Most clients start with the starter offer to see results before committing to a monthly plan." |
 | "We already have a creator/agency" | "Makes sense. Most brands I talk to want more hook variations to test. Want 2 spec videos to compare side by side?" |
 | "Not right now" | "Totally fair. Mind if I check back in [month]?" Note it in `next_step`. |
 | "Send more info" | One short paragraph + one sample + a booking link. No PDFs. |

@@ -1,5 +1,7 @@
 # Launch playbook: first 30 days
 
+Agents named in `code style` live in `.claude/agents/`.
+
 The goal for day 30 is **at least 2 paying clients** across the three segments, and a
 pipeline of active conversations. A local client is likely to come first.
 
@@ -12,7 +14,7 @@ pipeline of active conversations. A local client is likely to come first.
 
 ## Scorecard (review every Friday, decide at day 30–45)
 For each segment, track: messages sent → replies → calls → clients closed → revenue
-per hour worked. **Shift time toward the segment with the best revenue per hour.** Agents named in `code style` live in `.claude/agents/`.
+per hour worked. **Shift time toward the segment with the best revenue per hour.**
 
 ## Phase 0: setup (days 1–3)
 - [ ] Pick the **agency name** and check it's free (see `ops/business-setup.md`).
