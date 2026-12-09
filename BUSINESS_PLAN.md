@@ -53,7 +53,9 @@ content and uses AI tools, so this business matches their skills.
   3–4 clients reach the $8.5k/month goal.
 - **Positioning:** AI can make cheap videos, so sell strategy, testing and results,
   not just video volume.
-- Still to decide: product categories to focus on, final pricing, agency name, lead tools.
+- **Product categories:** (1) **beauty and skincare** (primary), (2) **home and kitchen**
+  (secondary). Avoid supplements and health products for now (FTC claim risk).
+- Still to decide: agency name (shortlist in progress), final pricing after first calls, lead tools.
 
 ## Status
 - Phase: **Launch prep** (Dec 2026). Agent team and launch kit are ready; next is Phase 0 in `playbook/LAUNCH.md` (name, categories, accounts, site).
@@ -68,3 +70,5 @@ content and uses AI tools, so this business matches their skills.
   platforms as a source of early clients.
 - 2026-12-09: **Client niche chosen: e-commerce and TikTok Shop brands** (not local
   businesses).
+- 2026-12-09: **Categories chosen: beauty/skincare (primary), home/kitchen (secondary).**
+  The founder delegated launch decisions to Claude and the agents.

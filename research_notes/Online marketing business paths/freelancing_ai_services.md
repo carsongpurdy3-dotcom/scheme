@@ -1,321 +1,342 @@
-# Freelance platforms, AI automation upsells and US business basics for an SMMA (as of Dec 2026)
+# Freelance platforms, AI automation upsells and US business basics for an e-commerce / TikTok Shop SMMA (as of Dec 2026)
 
-Scope, updated after the founder chose the social media marketing agency (SMMA) path: (1) Upwork and Fiverr as a source of first clients for social media management and short-form video (fees, rates, how to win first jobs); (2) AI automations (lead follow-up, chatbots, AI receptionists, review requests, GoHighLevel/Make/n8n/Zapier) as upsells to SMMA clients, with pricing and demand evidence; (3) US business basics for starting an agency (sole proprietor vs LLC, EIN, bank account, contracts, invoicing/Stripe, self-employment tax, quarterly estimates). Also covers income evidence (% earning $100k+), AI's effect on skill demand, guru traps, the $0 → $100k math and a 90-day plan. Everything is tailored to the founder in `BUSINESS_PLAN.md`: US, full-time, strong at sales, short-form video and tech/AI, about $0–$100 to start, needs cash flow early.
+Scope, updated twice during research: the founder chose an SMMA serving **e-commerce brands, especially TikTok Shop sellers doing about $10k–$200k/month and Shopify DTC brands** (not local businesses). These notes cover: (1) Upwork and Fiverr as a source of first clients for e-commerce video, UGC and TikTok Shop work (fees, rates, demand signals, how to win first jobs); (2) market pricing for UGC, short-form ad creative and TikTok Shop agency services, to validate the offer ladder in `BUSINESS_PLAN.md`; (3) AI-automation upsells for e-commerce (creator/affiliate outreach automation, ad creative testing, reporting dashboards) with tool costs; (4) income evidence (% earning $100k+), AI's effect on skill demand, guru traps and compliance; (5) US business basics (sole proprietor vs LLC, EIN, bank account, contracts, Stripe, self-employment tax, quarterly estimates); (6) the $0 → $100k math and a 90-day plan.
 
-Method note for the report writer: the network sandbox blocked direct page fetches to upwork.com, investors.upwork.com, globenewswire.com and mbopartners.com. Every figure comes from web-search extracts of the cited pages. These are primary sources where available (company releases, FTC, FCC, Federal Register, IRS) and otherwise third-party or vendor blogs, which are flagged. Spot-check the numbers that carry the most weight before publishing.
+Method note for the report writer: the network sandbox blocked direct page fetches to upwork.com, investors.upwork.com, globenewswire.com and mbopartners.com. Every figure comes from web-search extracts of the cited pages: primary sources where available (company releases, FTC, Federal Register, IRS), otherwise vendor or third-party blogs, which are flagged. Most UGC, TikTok Shop agency and tool pricing comes from vendors with a commercial stake, so treat it as directional. Earlier drafts covered local-business AI receptionists and missed-call automation. That material was cut after the niche changed.
 
 ---
 
-## 1. Are Upwork and Fiverr a good source of first SMMA clients (fees, dynamics, rates for social media and short-form video, how to win first jobs)?
+## 1. Are Upwork and Fiverr a good source of first clients for e-commerce video, UGC and TikTok Shop work (fees, dynamics, rates, how to win)?
 
 ### Takeaway
-Yes, as a cash-flow and testimonial channel, not as the long-term home of the agency. Upwork charges freelancers a variable 0–15% per contract plus about $0.15 per Connect to bid. Fiverr takes a flat 20%. Both are losing small buyers while spend per client rises. Marketplace rates for social media managers are low: Upwork shows a $14–$35/hr median, set by global competition. Direct US small-business retainers typically run $500–$2,500/mo. The founder should use the platforms to land 2–5 early video or social jobs and reviews, then sell retainers directly.
+Yes, as a cash-flow, portfolio and testimonial channel. E-commerce brands actively post UGC, TikTok video and TikTok Shop specialist jobs, but competition is heavy (50+ proposals on typical UGC posts) and many budgets are tiny (e.g., $50 per video). Upwork takes a variable 0–15% plus about $0.15 per Connect. Fiverr takes 20%. Both are losing small buyers while spend per client rises. Use the platforms to win 2–5 early brand jobs and proof, aiming for TikTok Shop specialist and creative-strategy posts that ask for retainers, not $50 one-off UGC clips. Then sell pilots and retainers directly.
 
 ### Cited Findings
+**Demand signals on the platforms (individual listings, not a survey)**
+- An Upwork lifestyle-brand UGC post asks for 15–45 second TikTok videos and per-video rates. It needs 3 hires and shows 50+ proposals — [Upwork job](https://www.upwork.com/freelance-jobs/apply/UGC-Content-Creator-for-Lifestyle-Brand_~021986132631625380585)
+- A supplement brand posted for a freelance "TikTok Shop Specialist" to build, launch and scale its shop, asking for project or monthly retainer pricing and past revenue results — [Upwork job](https://www.upwork.com/freelance-jobs/apply/Freelance-TikTok-Shop-Specialist_~022069010867042268842/)
+- A US-only UGC post offered a flat $50 for a 45–60 second vertical video — [Upwork job](https://www.upwork.com/freelance-jobs/apply/UGC-Creators-Wanted-for-Furniture-Mover-with-Wheels-Set_~021978655236775895789). An ongoing "UGC creator pool" post showed 20–50 proposals and 14 interviewing — [Upwork job](https://www.upwork.com/freelance-jobs/apply/UGC-Video-Creators-Creator-Pool-Ongoing-Work-Editing-Required_~022064394458030369725/)
+- Upwork's UGC hiring page shows an example editor at $150/hr (one profile, not a benchmark) — [Upwork UGC creators](https://www.upwork.com/hire/ugc-content-creators/). A Fiverr creator lists $45/hr for selfie-style UGC for TikTok/Reels — [Fiverr profile](https://fiverr.com/andreabtw/creat-ugc-videos-for-tiktok-instagram-and-facebook)
+- Fiverr sellers market TikTok Shop-specific work (shoppable videos, testimonial-style TikTok/Meta ads), and some cite their own affiliate sales results (e.g., "over $6,000 in sales"). Buyers appear to expect proof of results — [Fiverr gig](https://fiverr.com/monicalopezprod/create-tiktok-shop-ugc-videos-for-your-product); [Fiverr gig](https://fiverr.com/cabernathy_ugc/create-your-amazon-or-tiktok-shoppable-video)
+- Upwork TikTok Shop specialist profiles emphasize end-to-end shop operations: setup, daily operations, and affiliate/creator recruitment and management — [Upwork TikTok freelancers](https://www.upwork.com/hire/tiktok-freelancers/us/)
+
 **Upwork fees (freelancer side)**
-- The freelancer service fee "ranges from 0% to 15%" per contract. It is shown on the proposal or offer and locked for the life of the contract — [Upwork Help Center](https://support.upwork.com/hc/en-us/articles/211062538); [Upwork fee calculator](https://wf-seo.upwork.com/tools/upwork-fee-calculator); [Lilach Bullock](https://www.lilachbullock.com/how-much-does-upwork-take-fees-and-payouts/)
-- The variable fee began around May 1, 2025, replacing a flat 10%. Older contracts generally keep 10%. The formula is unpublished, and third parties cite category supply/demand, project type and account — [Snipework](https://snipework.com/answers/upwork-dynamic-fees-explained); [GigRadar](https://gigradar.io/blog/upwork-fees). One rate guide still describes a fixed "10% freelancer + 5% client" structure, which conflicts with the 0–15% model and is likely outdated — [goLance](https://golance.com/hiring/best-freelance-social-media-managers-hourly-rate)
-- Effective rates: "most freelancers" report about 10%, and GigRadar's agency data averages 11–13.5% — [GigRadar](https://gigradar.io/blog/upwork-fees) (GigRadar sells Upwork bidding tools)
-- Connects cost $0.15 each, sold in bundles of at least 10. One proposal costs about 6–16 Connects ($0.90–$2.40) per one source and 10–24 per another. Connects are not refunded when you lose a bid — [Upwex](https://upwex.io/blog/upwork-fees/); [FreelanceAtlas](https://freelanceatlas.com/upwork-fees/); [LevelUpUpwork](https://www.levelupupwork.com/blog/upwork-fees-explained) (third-party)
-- Freelancer Plus costs about $19.99/mo and includes 100 Connects (one source says 80). One source says Plus waives the 5% Direct Contracts fee — [NiceCoder](https://www.nicecoder.com/blog/upwork-fees-and-connects/); [FreelanceAtlas](https://freelanceatlas.com/upwork-fees/)
-- Withdrawals cost from $0 to $50 by method, e.g., $0.99 direct to a local bank and $50 for a USD wire — [Upwex](https://upwex.io/blog/upwork-fees/)
+- The service fee "ranges from 0% to 15%" per contract and is shown on the proposal or offer, then locked for the contract — [Upwork Help Center](https://support.upwork.com/hc/en-us/articles/211062538); [Upwork fee calculator](https://wf-seo.upwork.com/tools/upwork-fee-calculator)
+- The variable fee began about May 1, 2025, replacing a flat 10%. The formula is unpublished — [Snipework](https://snipework.com/answers/upwork-dynamic-fees-explained); [GigRadar](https://gigradar.io/blog/upwork-fees). Most freelancers report about 10%. GigRadar's agency data averages 11–13.5% (GigRadar sells Upwork bidding tools) — [GigRadar](https://gigradar.io/blog/upwork-fees)
+- Connects cost $0.15 each, with a minimum of 10. Sources put a proposal at about 6–16 Connects ($0.90–$2.40) or 10–24 Connects. Connects are not refunded on lost bids. Freelancer Plus is about $19.99/mo with 100 Connects (one source says 80) — [Upwex](https://upwex.io/blog/upwork-fees/); [FreelanceAtlas](https://freelanceatlas.com/upwork-fees/); [NiceCoder](https://www.nicecoder.com/blog/upwork-fees-and-connects/) (third-party)
 
 **Fiverr fees**
-- Sellers keep 80%. Fiverr takes 20% of every order, including extras and tips, at all levels including Pro — [FreelanceAtlas](https://freelanceatlas.com/fiverr-fees-for-sellers/); [Fastlancer](https://www.fastlancer.org/en/fastlancer-blog/fiverr-review/); [FreelancerCalculator](https://freelancercalculator.com/fiverr-seller-fees-2026-official-guide/) (third-party citing Fiverr Help Center)
-- Buyers pay a 5.5% fee plus a small-order fee. Most sources say $3.50 under $200, while some Help Center text says $3 under $100 (conflict). Funds clear after 14 days, or 7 for Seller Plus, Top Rated and Pro — [SkyDesigner](https://www.skydesigner.me/fiverr/fiverr-fees); [FreelanceAtlas](https://freelanceatlas.com/fiverr-fees-for-sellers/)
+- Sellers keep 80%. Fiverr takes 20% of every order, including extras and tips, at every level. Buyers pay 5.5% plus a small-order fee (sources conflict: $3.50 under $200 vs $3 under $100). Funds clear after 14 days, or 7 for top levels — [FreelanceAtlas](https://freelanceatlas.com/fiverr-fees-for-sellers/); [SkyDesigner](https://www.skydesigner.me/fiverr/fiverr-fees); [FreelancerCalculator](https://freelancercalculator.com/fiverr-seller-fees-2026-official-guide/) (third-party)
 
-**Marketplace dynamics (latest quarter)**
-- Upwork Q3 2026 (reported Nov 2, 2026): revenue $185.6M; GSV $914.1M (−10.1% YoY); active clients 717k (−10%, from 794k), framed as a deliberate shift to higher-value clients; GSV per active client a record $5,418 (+8%); GSV from AI-skilled talent $112M (+55%); "Business Plus" SMB product 8% of GSV; Q4 revenue guidance $169–177M — [Upwork IR](https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results); [StockTitan](https://www.stocktitan.net/sec-filings/UPWK/8-k-upwork-inc-reports-material-event-ca2085265179.html); [TradingKey](https://www.tradingkey.com/news/transcripts/262268655-)
-- Fiverr Q3 2026 (reported Oct 29, 2026): annual active buyers 2.4M (−25.8% from 3.3M); spend per buyer $373 (+12.9%); marketplace revenue $55.4M (−24.7%); services revenue $35.5M (+3.4%) — [GlobeNewswire](https://www.globenewswire.com/news-release/2026/10/29/3390901/0/en/fiverr-announces-third-quarter-2026-results.html); [Nasdaq](https://www.nasdaq.com/press-release/fiverr-announces-third-quarter-2026-results-2026-10-29)
-- Fiverr management blamed "ongoing compression in low-value transactional work" and traffic lost to search changes, and pointed to a shift toward $1,000+ projects — [Motley Fool transcript](https://fool.com/earnings/call-transcripts/2026/10/30/fiverr-fvrr-q3-2026-earnings-call-transcript/); [Benzinga](https://www.benzinga.com/news/26/10/62698797/fiverr-intl-q3-2026-earnings-call-transcript)
-- Fiverr cut about 250 staff (~30%) in Sept 2025 to become "AI-first" — [The Register](https://www.theregister.com/2025/09/16/fiverr_ai_layoff/); [Engadget](https://engadget.com/ai/fiverr-is-laying-off-250-employees-to-become-an-ai-first-company-215730063.html)
-
-**Rates for social media management and short-form video**
-- Upwork's own cost page puts the median for social media managers at $14–$35/hr (global talent pool) — [Upwork cost guide](https://www.upwork.com/hire/social-media-managers/cost/)
-- goLance lists junior social media managers (0–2 yrs) at about $20/hr and seniors at $80–$140/hr — [goLance](https://golance.com/hiring/best-freelance-social-media-managers-hourly-rate). DesignRush puts small businesses with budgets under $5k at $25–$45/hr — [DesignRush](https://designrush.com/agency/social-media-marketing/trends/social-media-marketing-costs). Bark puts US mid-level freelancers at about $50/hr — [Bark](https://www.bark.com/en/us/social-media-marketing/social-media-marketing-prices)
-- Small-business retainers: $500–$2,500/mo for managing 1–3 platforms, with beginners typically at $500–$1,200/mo per client — [dev.to pricing guide](https://dev.to/fermainpariz/how-much-should-you-charge-for-social-media-management-2026-pricing-guide-312k). Small-business packages commonly run $1,000–$2,500/mo — [Digital Applied](https://www.digitalapplied.com/blog/social-media-marketing-costs-2026-pricing-guide)
-- Short-form video: solo freelancers charge $150–$450 per video. A 4-Reels/month package runs $800–$1,200, and 4–8 videos/month run $800–$2,500 — [Fluxnote](https://fluxnote.io/guides/pricing-short-form-video-content); [Fluxnote](https://fluxnote.io/guides/social-media-video-pricing-guide)
-- Meta ads (a common SMMA add-on): Upwork specialists charge $15–$40/hr, median $25 (Upwork data cited by a vendor). Freelance management of small accounts costs $1,500–$3,500/mo, or 15–25% of ad spend for freelancers vs 10–20% for agencies — [Superscale](https://superscale.ai/learn/meta-ads-management-cost/)
+**Marketplace dynamics**
+- Upwork Q3 2026: GSV $914.1M (−10.1% YoY); active clients 717k (−10%), a deliberate shift to higher-value clients; GSV per active client a record $5,418 (+8%); GSV from AI-skilled talent $112M (+55%) — [Upwork IR](https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results); [StockTitan](https://www.stocktitan.net/sec-filings/UPWK/8-k-upwork-inc-reports-material-event-ca2085265179.html); [TradingKey](https://www.tradingkey.com/news/transcripts/262268655-)
+- Fiverr Q3 2026: annual active buyers 2.4M (−25.8%); spend per buyer $373 (+12.9%); marketplace revenue $55.4M (−24.7%). Management cited "compression in low-value transactional work" and a shift to $1,000+ projects — [GlobeNewswire](https://www.globenewswire.com/news-release/2026/10/29/3390901/0/en/fiverr-announces-third-quarter-2026-results.html); [Motley Fool transcript](https://fool.com/earnings/call-transcripts/2026/10/30/fiverr-fvrr-q3-2026-earnings-call-transcript/)
 
 **Winning the first jobs (platform guidance)**
-- Upwork ties early wins to a focused profile, a results-oriented portfolio and tailored proposals. A weak or empty portfolio is a top reason new freelancers don't get hired — [Upwork new-freelancer tips](https://www.upwork.com/resources/new-freelancer-tips); [Upwork: reasons you don't get jobs](https://www.upwork.com/resources/cant-get-jobs-on-upwork)
-- Keep proposals short (a few paragraphs plus bullets) with the aim of getting the client to open your profile. Start with smaller projects to earn the first 5-star review and a Job Success Score. Pricing too low or too high without a track record hurts — [Upwork beginner's guide](https://www.upwork.com/resources/upwork-for-beginners); [Upwork new-freelancer tips](https://www.upwork.com/resources/new-freelancer-tips)
-- Upwork says the Availability Badge can raise job invitations by up to 70%. Boosted Proposals is a paid visibility feature (mechanics not detailed in the sources found) — [Upwork new-freelancer tips](https://www.upwork.com/resources/new-freelancer-tips)
-- Upwork acknowledges that the first job is often the hardest to land — [Upwork](https://www.upwork.com/resources/cant-get-jobs-on-upwork). In one niche sample about 1/3 of freelancers quit before earning $1,000 — [dev.to (rimutaka)](https://dev.to/rimutaka/how-much-can-you-earn-on-upwork-before-you-give-up-3mha) (anecdotal, older)
+- Upwork links early wins to a focused profile, a results-oriented portfolio and tailored, short proposals (a few paragraphs plus bullets). A weak or empty portfolio is a top reason for not getting hired. It suggests starting small for the first 5-star review — [Upwork new-freelancer tips](https://www.upwork.com/resources/new-freelancer-tips); [Upwork beginner's guide](https://www.upwork.com/resources/upwork-for-beginners); [Upwork: reasons you don't get jobs](https://www.upwork.com/resources/cant-get-jobs-on-upwork)
+- Upwork says the Availability Badge raises job invitations by up to 70%. Boosted Proposals is a paid visibility option — [Upwork new-freelancer tips](https://www.upwork.com/resources/new-freelancer-tips)
 
 ### Inferences
-- Fee drag: netting $100k needs about $111k GSV at a 10% Upwork fee, $118k at 15%, and $125k on Fiverr at 20% (arithmetic). Use platforms to acquire clients, then grow direct relationships only within platform terms. Upwork's ToS restricts taking platform-sourced clients off-platform for 24 months unless a conversion fee is paid, so read the ToS first.
-- Price positioning: a US founder cannot win on price against a $14–$35/hr global median. Win on specialization and proof instead, e.g., "short-form video editor for [niche] who also sets up posting automations," with sample edits in the portfolio. Bid on fixed-price video and Reels packages ($150–$500/video) rather than generic hourly "social media manager" posts.
-- Fiverr's buyer base is shrinking fastest at the low end, so $5–$50 gigs are a poor bet. Set up 2–3 packaged gigs at $100+ (e.g., "5 edited Reels with captions") as a secondary channel.
-- Budget: at roughly $1–$3.60 per proposal, 100 proposals cost $100–$360. Use free monthly Connects plus a small top-up before paying for Freelancer Plus.
+- Avoid the $50-per-UGC-video market, which is crowded with on-camera creators. Bid on posts that need strategy plus production: "TikTok Shop specialist," "TikTok ad creative / hook testing," "video editor for DTC brand," "affiliate creator outreach manager." These map directly onto the founder's offer ladder and invite retainer pricing.
+- Proof sells on these platforms. Before bidding, build 6–10 sample product videos (buy 2–3 cheap products, or use a friend's brand) showing hooks, demos and captions. If possible, post them as a TikTok Shop affiliate on the founder's own account to generate real view and sales screenshots.
+- Fee drag: netting $100k needs about $111k GSV at Upwork's 10% fee, $118k at 15%, and $125k on Fiverr's 20%. Move to direct deals only within platform terms (Upwork restricts off-platform conversion of platform-sourced clients for 24 months unless a conversion fee is paid).
+- Budget: about $1–$3.60 per proposal, so 100 proposals cost $100–$360. Use free Connects plus a small top-up first.
 
 ### Gaps
-- Official Upwork/Fiverr fee pages were not fetched. Connects-per-proposal, the Freelancer Plus allotment and Fiverr's small-order fee rest on third-party sources.
-- No Fiverr-specific pricing data was found for social media management or short-form video gigs.
-- No data on time to first contract for new US social/video freelancers. Rising Talent eligibility and the effect of specialized profiles on ranking were not confirmed.
+- No market-wide data on the volume of e-commerce, UGC or TikTok Shop jobs on Upwork/Fiverr, or on median rates for TikTok Shop specialists.
+- Official Upwork/Fiverr fee pages were not fetched (third-party sources only).
 
 ---
 
-## 2. What do freelancers/independents actually earn, and what % earn $100k+?
+## 2. What do e-commerce brands pay for UGC, short-form ad creative and TikTok Shop agency services, and does the founder's offer ladder fit the market?
 
 ### Takeaway
-About 7–8% of all US independents earn $100k+: 5.6M of 72.9M in MBO's 2025 report, and a secondary source reports 5.8M of 74.9M for 2026. Among full-time independents the figure is about 20%. Full-time skilled freelancers report an $85k median (Upwork survey). Six figures is a top-quintile outcome even among full-timers, and marketplace-only freelancers likely fall below these figures.
+The working ladder in `BUSINESS_PLAN.md` sits at the low-to-mid end of published TikTok Shop agency pricing, which suits a new agency: a $1k–$2k pilot for 8–12 videos, a $2k–$4k/mo retainer, and a hybrid deal with 3–8% of attributable sales. Standard UGC videos cost brands $150–$500 each, with usage rights and hook variations extra. Creator-management retainers run $2k–$5k/mo, and full-service TikTok Shop agencies quote $2k–$40k/mo, often plus 5–20% of creator or GMV revenue. The main risk is margin: paying outside creators $150+ per video would erase the margin on a $1k–$2k pilot.
 
 ### Cited Findings
-- MBO Partners 2025 (fielded April 2025; n=6,474 US residents incl. 2,402 independents): a record 5.6M independents earn $100k+, up about 19% from 4.7M in 2024 and roughly double 2020's ~3M — [MBO 2025 report](https://www.mbopartners.com/state-of-independence/2025-report); [Forbes](https://www.forbes.com/sites/elainepofeldt/2025/10/29/six-figure-self-employment-surges-report-finds/)
-- MBO 2025 totals: 72.9M independents, of whom 27.6M are full-time and 7.9M part-time (down from 11.1M in 2022), with occasional workers making up the rest (one secondary source says 37.4M) — [Staffing Industry Analysts](https://www.staffingindustry.com/news/global-daily-news/number-of-independent-workers-rises-again-mbo-partners); [MBO PDF](https://info.mbopartners.com/rs/mbo/images/MBO_2025_State_of_Independence_Research_Report.pdf)
-- MBO 2026 (released Sept 28, 2026, per a single secondary source): 74.9M independents and about 5.8M earning $100k+. Full-time independents are 22% of the US full-time workforce, up 114% since 2020 — [SelfEmployed.com](https://www.selfemployed.com/?p=104978)
-- Upwork Future Workforce Index 2025: 28% of US skilled knowledge workers freelance (>20M), earning about $1.5T in 2024. Freelance-only workers report an $85k median income vs $80k for full-time employees — [Upwork](https://www.upwork.com/press/releases/upwork-study-finds-1-in-4-u-s-skilled-knowledge-workers-now-work-independently-generating-1-5-trillion-in-earnings) (company-sponsored; sample skews educated, with 37% holding postgraduate degrees)
-- Upwork FWI 2026 (July 14, 2026): more than 1 in 3 skilled US knowledge workers freelance. Freelancers doing AI work on Upwork earn 34% more per hour — [Upwork](https://www.upwork.com/press/releases/upworks-future-workforce-index-2026-how-ai-is-redefining-the-value-of-work-as-skilled-freelancing-accelerates)
-- Payoneer (dated): US freelancers averaged $31/hr (2017–18 survey of ~21k) — [Money.com](https://money.com/how-much-freelancers-earn/?amp=true). The North American average was $44/hr in 2022 (incl. Canada/Mexico) — [People Matters](https://www.peoplematters.in/news/compensation-benefits/freelancers-are-earning-more-since-the-pandemic-started-payoneer-study-32613?page=2)
+**UGC per-video rates (vendor/marketplace blogs)**
+- A standard UGC video costs $150–$500 — [Toptal](https://www.toptal.com/creator/post/how-much-do-ugc-creators-charge-per-video). The market average is about $150–$200 — [Hoo.be](https://hoo.be/blog/ugc-creator-rates-2026)
+- US tiers: beginners $150–$300 per video, mid-tier $400–$800, established $1,000–$3,000+. Health/wellness runs $600–$1,500 and beauty/skincare $250–$1,200. Extra hook/CTA variations cost $50–$100 each — [Fueler](https://www.fueler.io/blog/ugc-creator-rates-in-the-us-pricing-guide). Insense puts beginners at $50–$400 — [Insense](https://insense.pro/blog/ugc-creator-rates)
+- Usage rights cost extra: whitelisting/Spark Ads add 25–50% of base per 30 days, and a perpetual buyout adds 150–300% — [Billo](https://billo.app/blog/ugc-rates/). Paid-ads usage for 30 days adds €200–€500 per video, and unlimited paid usage adds €1,000+ — [Xolo](https://blog.xolo.io/top-ugc-creator-pricing-guide-with-rate-examples)
+- Billo's platform pricing starts at $99/video, bundling creator pay, fees and rights. Bundles of 5+ videos average about a 19% discount — [Billo](https://billo.app/blog/ugc-rates/); [Influee](https://influee.co/blog/ugc-price)
+
+**TikTok Shop agency pricing (vendor blogs and agency pages)**
+- Full-service TikTok Shop agency retainers run $6,000–$40,000/mo, plus 5–15% of ad spend and 5–20% commission on creator-affiliate revenue — [MarketerHire](https://marketerhire.com/blog/tiktok-shop-marketing-agency). A lower range of $2,000–$15,000+/mo is also cited — [Stack Influence](https://stackinfluence.com/blog/tiktok-shop-agency-how-to-compare-services-and-costs)
+- Creator-management-only retainers typically run $2,000–$5,000/mo (managed roster, outreach, monthly report) — [Hubfluence](https://www.hubfluence.io/blog/tiktok-shop-creator-management-cost)
+- Published examples (Oct 2026 survey): Darkroom $6,500/mo (setup, creator/affiliate program, Shop ads, LIVE); Top Growth Marketing $2,000–$10,000/mo; Evolve $995 shop setup, $795 creator program build, $595 LIVE — [Evolve](https://evolveamz.com/tiktok-shop-agency-pricing/); [Evolve best agencies](https://evolveamz.com/best-tiktok-shop-agencies-2026/)
+- Common pricing models are a flat retainer, a GMV share, a hybrid (smaller retainer plus performance) or a setup fee. One agency charges a retainer plus 10–30% of GMV. Pricing TikTok Shop like simple ad management leads to underpricing — [Hubfluence pricing](https://www.hubfluence.io/blog/how-to-price-tiktok-shop-agency-services); [FiveX](https://www.fivex.com/blog/tiktok-shop-agency-pricing-profit-control/)
+
+**TikTok Shop economics on the brand side (shapes what clients can afford)**
+- US referral fee: 6% on qualified transactions from April 1, 2024 (some categories 5%). New sellers get 3% for 30 days after their first eligible sale — [FitSmallBusiness](https://fitsmallbusiness.com/what-is-tiktok-shop/); [FitSmallBusiness fees](https://fitsmallbusiness.com/how-much-does-tiktok-shop-take/)
+- Sellers report the fee rising to 8% on Aug 4, 2026, but TikTok's public documentation hadn't confirmed it at the time of the source (unverified) — [beBOLD](https://www.bebolddigital.com/news/tiktok-shop-8-percent-referral-fee); [FastMoss](https://www.fastmoss.com/blog/tiktok-shop-seller-costs-in-the-us-2026-fees-creator-commissions-fulfillment-returns-real-profit/)
+- Affiliate commissions are set by the seller from 1% to 80%, with a reported US average of 13.02% and typical 10–20%. They come on top of the referral fee — [Dashboardly](https://www.dashboardly.io/statistics/tiktok-shop-fee-commission-statistics); [HamsterGarage](https://www.hamstergarage.com/article/tiktok-shop-affiliate-commission-rates-fees-payouts)
+- US TikTok Shop GMV estimates conflict: one tracker reports $33.8B in 2025 (+117% YoY), while a guide projects $23.4B for 2026. Both cannot be right on the same basis, and neither is an official TikTok figure — [Dashboardly](https://www.dashboardly.io/statistics/tiktok-shop-fee-commission-statistics); [Digital Applied](https://digitalapplied.com/blog/tiktok-shop-2026-social-commerce-guide)
 
 ### Inferences
-- Calculated shares: 5.6M / 72.9M ≈ 7.7% (2025) and 5.8M / 74.9M ≈ 7.7% (2026) of all independents. 5.6M / 27.6M ≈ 20% of full-timers, assuming nearly all $100k+ earners are full-time (plausible, unconfirmed). Suggested phrasing: "about 1 in 13 of all independents, about 1 in 5 full-timers."
-- The jump from a $25/hr marketplace median to a $1,000–$2,500/mo direct retainer is mostly sales and positioning, which is the founder's strength.
+- Ladder check: a $1k–$2k pilot for 8–12 videos works out to about $85–$250 per video, at or below standard UGC rates. It is profitable only if the founder films or edits in-house (product demos, faceless or voiceover formats, hook variations) or uses TikTok Shop affiliate creators paid by commission plus free samples rather than flat fees. Do not resell $150–$300 flat-fee UGC creators inside a $1,500 pilot.
+- A $2k–$4k retainer sits at the bottom of the TikTok Shop agency range ($2k–$15k+) and inside the creator-management band ($2k–$5k). That is credible for a new agency once 1–2 case studies exist.
+- On the hybrid fee, 3–8% of attributable sales is below the 5–20% affiliate-revenue and 10–30% GMV commissions some agencies charge, so there is room to raise it later. Define attribution precisely in the contract (Section 9).
+- Client affordability: a $50k/mo TikTok Shop brand pays about 6–8% referral fees plus 10–20% creator commissions plus COGS and fulfillment. A $3k retainer is 6% of revenue. This is why the plan's floor of about $10k/mo GMV is risky: at $10k–$20k/mo, a $2k–$4k retainer is 10–40% of revenue. Target brands at $30k+/mo, or price smaller brands on pilots and performance.
 
 ### Gaps
-- No official Upwork/Fiverr earnings distribution (share earning $0, $1k, $10k+). No current US-only Payoneer rate. No income data specific to SMMA owners was found.
+- No independent (non-vendor) survey of TikTok Shop agency pricing or UGC rates. No official TikTok confirmation of the reported 8% fee. No reliable 2026 US GMV figure.
 
 ---
 
-## 3. Which SMMA-relevant skills are rising vs falling in demand because of AI?
+## 3. What do freelancers/independents actually earn, and what % earn $100k+?
 
 ### Takeaway
-AI is commoditizing generic copywriting, basic graphics and simple one-off edits. Demand is growing fast for AI-assisted video, AI integration, chatbots and automation. An SMMA that sells short-form video plus systems (automation and AI follow-up) is on the rising side. One that sells "we post 3 captioned graphics a week" is on the falling side.
+About 7–8% of all US independents earn $100k+: 5.6M of 72.9M (MBO 2025), and a secondary source reports 5.8M of 74.9M for 2026. Among full-time independents the figure is about 20%. Full-time skilled freelancers report an $85k median. Six figures is a top-quintile outcome even for full-timers.
 
 ### Cited Findings
-- Upwork In-Demand Skills 2026 (Feb 2026): demand for AI-referencing skills rose 109% YoY vs 23% for other skills. Growth by skill: AI video generation and editing +329%, AI integration +178%, AI data annotation +154%, e-commerce management +130%, AI image generation +95%, AI chatbot development +71%. Demand held up in creative, marketing and customer support — [Upwork press release](https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work); [Upwork research](https://upwork.com/research/in-demand-skills-2026); [Quartz](https://qz.com/demand-is-rising-for-these-ai-skills-in-2026) (company data; YoY growth from undisclosed bases)
-- Teutloff et al. (2025, *J. Economic Behavior & Organization*): demand for substitutable skills (writing, translation) fell 20–50% vs trend, with the sharpest drop in short 1–3 week jobs. Demand rose for complementary skills — [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0167268124004591)
-- Demirci et al. (2025): automation-prone writing and coding posts fell about 21%, and image-creation posts about 17%, within 8 months of ChatGPT. Hui et al. (2024, Upwork data): writing freelancers had 4.7% fewer jobs and 5.1% lower monthly income — summarized in [arXiv review](https://arxiv.org/pdf/2509.15265)
-- An Upwork-commissioned study found writing earnings −8% and translation −10%, while high-value contracts rose — [Upwork research](https://www.upwork.com/research/generative-ai-work-value) (company-funded)
-- Counterpoint: some declines may reflect macro contraction rather than AI — [arXiv 2605.23159](https://arxiv.org/pdf/2605.23159). "The more commodified your job, the more likely AI can do it" — [The Conversation](https://theconversation.com/the-more-commodified-your-job-the-more-likely-ai-can-do-it-lessons-from-online-freelancing-280236)
+- MBO Partners 2025 (fielded April 2025; n=6,474 incl. 2,402 independents): a record 5.6M independents earn $100k+, up about 19% from 4.7M in 2024 and roughly double 2020's ~3M — [MBO 2025 report](https://www.mbopartners.com/state-of-independence/2025-report); [Forbes](https://www.forbes.com/sites/elainepofeldt/2025/10/29/six-figure-self-employment-surges-report-finds/)
+- MBO 2025 totals: 72.9M independents, of whom 27.6M are full-time and 7.9M part-time, with occasional workers making up the rest — [Staffing Industry Analysts](https://www.staffingindustry.com/news/global-daily-news/number-of-independent-workers-rises-again-mbo-partners); [MBO PDF](https://info.mbopartners.com/rs/mbo/images/MBO_2025_State_of_Independence_Research_Report.pdf)
+- MBO 2026 (Sept 28, 2026; single secondary source): 74.9M independents and about 5.8M earning $100k+. Full-time independents are 22% of the US full-time workforce — [SelfEmployed.com](https://www.selfemployed.com/?p=104978)
+- Upwork Future Workforce Index 2025: freelance-only skilled workers report an $85k median vs $80k for full-time employees. Freelancers earned about $1.5T in 2024 — [Upwork](https://www.upwork.com/press/releases/upwork-study-finds-1-in-4-u-s-skilled-knowledge-workers-now-work-independently-generating-1-5-trillion-in-earnings) (company-sponsored; skews educated)
+- Upwork FWI 2026: freelancers doing AI work earn 34% more per hour — [Upwork](https://www.upwork.com/press/releases/upworks-future-workforce-index-2026-how-ai-is-redefining-the-value-of-work-as-skilled-freelancing-accelerates)
+- Attrition anecdote: in one Upwork niche sample about 1/3 of freelancers quit before earning $1,000 — [dev.to (rimutaka)](https://dev.to/rimutaka/how-much-can-you-earn-on-upwork-before-you-give-up-3mha) (older, single niche)
 
 ### Inferences
-- Position the agency around outcomes (leads, booked calls, reviews, views) and human-on-camera short-form video, which AI can't fully replace for local businesses. Use AI internally to cut production time, then sell more output per client or keep the margin.
-- Avoid making standalone caption writing, stock-graphic posting or blog copy a core paid deliverable.
+- Calculated: 5.6M / 72.9M ≈ 7.7% of all independents, and 5.6M / 27.6M ≈ 20% of full-timers (assuming nearly all $100k+ earners are full-time). Suggested phrasing: "about 1 in 13 independents, about 1 in 5 full-timers."
 
 ### Gaps
-- No platform data on n8n, Make or GoHighLevel as named skills. Upwork growth percentages measure job-post mentions, not earnings.
+- No platform earnings distributions. No income data specific to SMMA, UGC or TikTok Shop agency owners.
 
 ---
 
-## 4. Which AI automations work as SMMA upsells, what do SMBs pay, and how much demand is real vs hype?
+## 4. Which skills are rising vs falling in demand because of AI, and what does that mean for an e-commerce creative agency?
 
 ### Takeaway
-The natural upsells for SMMA clients are missed-call text-back, speed-to-lead SMS/email follow-up, website/DM chatbots, AI receptionists and review-request automation. Demand is real but early. Census data show about 1 in 4 US firms using AI in business functions (late 2026), while US Chamber surveys say 58–66% of small businesses "use AI," mostly as staff using chat tools. Off-the-shelf AI receptionists cost $25–$400/mo and review platforms $49–$600/mo. Agency upsell pricing therefore has to rest on setup, integration and measured outcomes: reasonable ranges are $300–$1,500 setup plus $150–$500/mo per add-on, or about $1,500–$5,000 setup plus $500–$1,500/mo for custom bots (weakly sourced).
+AI video generation and editing is the fastest-growing skill on Upwork (+329% YoY). Writing, translation and basic image work have lost 5–50% of demand in multiple studies. Cheap AI video therefore makes production volume a commodity, which supports the plan's positioning: sell creative strategy, hook testing and measured sales lift, and use AI internally to produce more variations faster.
 
 ### Cited Findings
-**Adoption (demand reality check)**
-- Census BTOS: about 24.2% of US firms used AI in Oct 5–18, 2026 (24.6% the prior wave), up from 19.8% at May 3, 2026 and 17–20% in Dec 2025–May 2026. The question was reworded in Nov 2025 ("any business function"), which breaks comparability with older data — [Omago](https://www.omago.ai/blog/us-small-business-ai-adoption-2026); [USA Times](https://usatimes.com/census-btos-ai-adoption-rate-firm-size-sector-2026/); [Mozgii](https://news.mozgii.com/census-bureau-ai-survey-us-business-ai-use) (secondary summaries)
-- Sector rates (Sept 21–Oct 4, 2026): information 46.4%, professional services 43.8%, finance and insurance 40.5%. Firms with 250+ employees: 39.5% — [USA Times](https://usatimes.com/census-btos-ai-adoption-rate-firm-size-sector-2026/)
-- US Chamber 2025: 58% of small businesses use generative AI (40% in 2024) — [US Chamber](https://uschamber.com/technology/empowering-small-business-the-impact-of-technology-on-u-s-small-business). The 2026 edition reports 66% using AI (n=3,732, under 250 employees; broader metric) — [US Chamber 2026 PDF](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)
-
-**Pain points behind the upsell (mostly vendor data)**
-- Missed-call rates: home services 14%, healthcare 32%, legal 28% (CallRail, Jan 2025) — [CallRail](https://www.callrail.com/blog/missed-calls-cost-businesses-more-than-ever). Invoca found 27% of calls to home services go unanswered — [Invoca](https://invoca.com/blog/how-much-missed-sales-calls-cost-home-services-businesses). The common "62% unanswered" statistic comes from a Ruby study of about 85 businesses (weak) — [Medium](https://medium.com/@jtgrahamm/the-silent-profit-killer-why-62-of-your-business-calls-go-unanswered-and-what-its-costing-you-7619af72cce4)
-- 78% of 1,000 surveyed consumers say they have abandoned a business after an unanswered call (stated intent) — [CallRail](https://www.callrail.com/blog/missed-calls-cost-businesses-more-than-ever). Vendors put the value of one missed call at $200–$1,000+, with no independent study — [Signpost](https://www.signpost.com/blog/how-much-revenue-do-home-services-businesses-lose-from-missed-calls)
-
-**Price anchors SMB owners will compare against**
-- AI receptionist SaaS entry plans cost $25–$100/mo (often capped at about 30 calls or 60 minutes). My AI Front Desk is $99/mo for 200 minutes ($79 annual). RingCentral's AI add-on is about $49–$59/mo. Smith.ai Pro starts at $150 for 75 calls. The "professional" tier ($150–$400/mo for 300–1,000 minutes with CRM and calendar integration) is where most service businesses end up — [SalesCaptain](https://blog.salescaptain.com/ai-receptionist-cost-per-month-2026-pricing-guide/); [CloudTalk](https://www.cloudtalk.io/blog/ai-receptionists-for-small-business/); [ConstantConcepts](https://constantconcepts.ai/blog/ai-receptionist-cost/)
-- Custom voice agent builds cost $3,000–$12,000 one-time plus $200–$800/mo — [OnCallClerk](https://oncallclerk.com/blog/ai-voice-agents-small-business-guide); [Beancount](https://beancount.io/blog/2026/08/16/ai-receptionist-small-business-missed-call-revenue-bookkeeping-guide) (vendor blogs)
-- Agency chatbot pricing: a one-time build fee plus a monthly retainer, with software and model usage often billed on top. Setups typically run $1,500–$5,000 and retainers $500–$1,500/mo — [AI agency pricing calculator](https://ai-agency-pricing-calculator.pages.dev/) (ad-supported, unverified); [InsertChat](https://insertchat.com/blog/ai-chatbot-agency-price-floor). "Platform vendors say $50/month. Agencies say $10,000. Freelancers say $2,000" — [Jotform](https://www.jotform.com/ai/agents/chatbot-pricing/)
-- Review platforms: Birdeye about $299–$449 per location/mo, Podium Core about $399 and Pro about $599 (AI reply add-on about $99). Cheaper tools run $49–$125/mo — [CostBench](https://www.costbench.com/compare/birdeye-vs-podium/); [dev.to](https://dev.to/byronwade/how-much-does-birdeye-actually-cost-in-2026-real-pricing-analysis-5a02); [Prospeo](https://prospeo.io/s/podium-pricing-reviews-pros-and-cons) (third-party/competitor estimates)
+- Upwork In-Demand Skills 2026: AI skills demand +109% YoY vs +23% for other skills. Growth by skill: AI video generation/editing +329%, AI integration +178%, e-commerce management +130%, AI image generation +95%, AI chatbot development +71% — [Upwork press release](https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work); [Upwork research](https://upwork.com/research/in-demand-skills-2026) (job-post mentions from undisclosed bases)
+- Teutloff et al. (2025, *J. Economic Behavior & Organization*): demand for substitutable writing and translation fell 20–50% vs trend, hitting short 1–3 week jobs hardest — [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0167268124004591)
+- Demirci et al. (2025): automation-prone writing and coding posts fell about 21%, and image-creation posts about 17%, within 8 months of ChatGPT. Hui et al. (2024): writing freelancers had −4.7% jobs and −5.1% income — [arXiv review](https://arxiv.org/pdf/2509.15265)
+- An Upwork-commissioned study found writing earnings −8% and translation −10% while high-value contracts rose — [Upwork research](https://www.upwork.com/research/generative-ai-work-value). Counterpoint: some declines may be macro-driven — [arXiv 2605.23159](https://arxiv.org/pdf/2605.23159)
+- Fiverr: "compression in low-value transactional work" and a shift to $1,000+ projects — [Motley Fool transcript](https://fool.com/earnings/call-transcripts/2026/10/30/fiverr-fvrr-q3-2026-earnings-call-transcript/)
 
 ### Inferences
-- Upsell menu with suggested prices (judgment anchored to the figures above; test in market):
-  - Missed-call text-back + speed-to-lead SMS/email follow-up: $300–$750 setup + $97–$197/mo.
-  - Review-request automation (send to all customers, FTC-compliant): $300–$500 setup + $97–$197/mo, well below Birdeye/Podium's $299–$599.
-  - Website/DM chatbot (FAQ + lead capture + booking): $750–$2,000 setup + $150–$400/mo.
-  - AI receptionist (inbound only): $1,000–$1,500 setup + $297–$497/mo, positioned against $150–$400 SaaS by including setup, integration, monitoring and reporting.
-  - Bundle all of the above with the social retainer ("Content + Lead Machine") so the client sees one outcome-based price rather than four tools.
-- Sell to the verticals where one recovered job pays for the add-on: high-ticket, phone-driven businesses such as HVAC/plumbing/roofing, med spa, dental, legal, auto repair. In low-ticket businesses, upsells are hard to justify.
-- Demand reality: the Census/Chamber gap suggests owners are curious but most haven't deployed AI in operations. Expect skepticism, and lead with a demo plus a missed-call or response-time audit, not "AI."
+- Rising and a fit for the founder: AI-assisted short-form editing (more hooks and variants per hour), e-commerce/TikTok Shop management, creator-program operations, and automation that links creative to sales data.
+- Falling, so don't sell as core: standalone product-description copy, basic static product graphics, and simple one-off edits.
+- Compliance caveat on AI avatars and "AI UGC" posing as real customers: see Section 6 (FTC).
 
 ### Gaps
-- No independent survey of what SMBs pay agencies for AI chatbots, voice agents or automations. All agency prices are vendor or calculator figures.
-- No independent churn or ROI data for SMB AI add-ons.
+- No data on the specific market for AI-generated UGC/avatar ads or on brand acceptance of it.
 
 ---
 
-## 5. What do the upsell tools cost, and what are GoHighLevel white-label/SaaS reselling economics?
+## 5. Which AI-automation upsells fit e-commerce clients (creator outreach automation, ad creative testing, reporting dashboards), and what do the tools cost?
 
 ### Takeaway
-The delivery stack is cheap: n8n is free to self-host, GoHighLevel starts at $97/mo, and voice AI runs about $0.07–$0.15/min. A $300–$500/mo add-on can therefore carry 65–85% gross margin before labor. GHL "SaaS mode" needs the $497/mo Agency Pro plan. GHL's 40% recurring affiliate commission explains much of its YouTube hype.
+The best e-commerce upsells connect content to sales. (1) Creator/affiliate outreach automation for TikTok Shop: brands pay $2k–$5k/mo for managed creator programs, while DIY software costs $49–$149/mo. (2) Ad creative testing systems: hook-variant production plus a testing log. (3) Reporting dashboards that join TikTok Shop, Shopify and ad data: analytics SaaS like Triple Whale starts at a few hundred dollars a month. Because software anchors are cheap, the upsell has to be priced as a managed service with outcomes, not as a tool.
 
 ### Cited Findings
-- GoHighLevel: Starter $97/mo (up to 3 sub-accounts), Unlimited $297/mo, Agency Pro $497/mo ($4,970/yr) with SaaS Mode, Stripe auto-provisioning and rebilling with markup. AI Employee costs about $50–$97 per sub-account, and usage (SMS, calls, email) is extra — [GHLDesk](https://ghldesk.com/gohighlevel-pricing/); [ClickFunnels](https://www.clickfunnels.com/blog/gohighlevel-pricing/); [AgencyStackLab](https://agencystacklab.com/gohighlevel/pricing/); [SetSmart](https://setsmart.io/blog/gohighlevel-white-label) (third-party)
-- White-label branding comes with Unlimited ($297); resale rights (SaaS Mode) only with Agency Pro ($497) — [RevenueGeeks](https://revenuegeeks.com/guides/gohighlevel-white-label); [Webdew](https://www.webdew.com/blog/gohighlevel-saas-mode)
-- Typical resale is $197–$297/mo per client. Example: 10 × $297 = $2,970 − $497 = $2,473 (83%) before usage. Texting clients need A2P 10DLC registration and a number. Claims of "low churn / 70–90% margin" come without data — [CoursePlatformsReview](https://www.courseplatformsreview.com/blog/highlevel-saas-mode/); [Webdew](https://www.webdew.com/blog/gohighlevel-saas-mode)
-- HighLevel affiliate commission: 40% recurring, plus 5% on a second tier. Creators and YouTubers are targeted as affiliates — [HighLevel affiliates](https://gohighlevel.com/affiliates); [NetPartners](https://netpartners.marketing/highlevel-affiliate-payouts-explained/)
-- n8n: Community Edition is free to self-host. Cloud Starter about $24/mo, Pro about $60/mo, Business $800/mo — [CloudZero](https://www.cloudzero.com/blog/n8n-pricing/). Zapier entry pricing conflicts ($19.99–$29.99/mo). Make Core about $9–$16/mo — [dev.to](https://dev.to/devtoolpicks/zapier-vs-make-vs-n8n-in-2026-the-honest-comparison-for-solo-developers-1b46). An 8-action workflow run 10k times/mo costs about $489 on Zapier vs about €50 on n8n Cloud — [AutomationAtlas](https://automationatlas.io/guides/zapier-make-n8n-cost-by-workload/)
-- Voice AI: Retell about $0.07–$0.31/min (including a $0.055/min infrastructure fee). Vapi charges $0.05/min plus pass-through, about $0.087–$0.144/min realistic — [Dupple](https://dupple.com/learn/retell-ai-pricing); [Telnyx](https://telnyx.com/resources/vapi-pricing); [Retell](https://retellai.com/blog/ai-voice-agent-pricing-full-cost-breakdown-platform-comparison-roi-analysis) (vendor or competitor sources)
+**Creator/affiliate outreach**
+- TikTok Shop creator-affiliate work covers recruiting creators into the Affiliate program, setting commissions, seeding product, managing payouts and pruning underperformers — [MarketerHire](https://marketerhire.com/blog/tiktok-shop-marketing-agency)
+- Managed creator-program retainers: $2,000–$5,000/mo — [Hubfluence](https://www.hubfluence.io/blog/tiktok-shop-creator-management-cost)
+- DIY software: AfterShip affiliate plan at $49/mo for one store (creator discovery, outreach, follow-up). Hubfluence at about $149/mo (discovery, outreach, samples, GMV tracking) — [AfterShip pricing](https://www.aftership.com/pricing/affiliates); [Hubfluence](https://www.hubfluence.io/blog/tiktok-shop-creator-management-cost) (vendor sources)
+
+**Reporting/attribution dashboards**
+- Triple Whale has a free plan plus Foundation, Automate and Enterprise tiers priced by trailing-365-day order revenue (GMV). Reported starting prices conflict: Foundation from $219 (Shopify listing) or $549/mo, Automate from $749, rising to about $2,529 (Foundation) and $4,199 (Automate) at higher GMV tiers. Paid plans may carry 12-month commitments even when billed monthly — [Coupler](https://blog.coupler.io/triple-whale-pricing-overview/amp/); [Venon](https://venon.io/blog/triple-whale-pricing); [PricingSaaS](https://pricingsaas.com/companies/triplewhale); [Kanal](https://getkanal.com/blog/triple-whale-pricing) (third-party)
+
+**Automation backbone (for outreach sequences, data pulls, reporting)**
+- n8n Community Edition is free to self-host. Cloud Starter about $24/mo, Pro about $60/mo — [CloudZero](https://www.cloudzero.com/blog/n8n-pricing/). Zapier entry pricing conflicts ($19.99–$29.99/mo). Make Core about $9–$16/mo — [dev.to](https://dev.to/devtoolpicks/zapier-vs-make-vs-n8n-in-2026-the-honest-comparison-for-solo-developers-1b46)
+- An 8-action workflow run 10k times/mo costs about $489 on Zapier vs about €50 on n8n Cloud — [AutomationAtlas](https://automationatlas.io/guides/zapier-make-n8n-cost-by-workload/)
+- GoHighLevel (useful as the agency's own CRM and outreach pipeline rather than a client product): Starter $97/mo, Unlimited $297, Agency Pro $497 (SaaS mode). GHL pays affiliates 40% recurring, which explains much of its YouTube promotion — [GHLDesk](https://ghldesk.com/gohighlevel-pricing/); [HighLevel affiliates](https://gohighlevel.com/affiliates)
+
+**Demand context (SMB AI adoption)**
+- Census BTOS: about 24.2% of US firms used AI in business functions (Oct 5–18, 2026), up from 19.8% in May 2026. The question was reworded in Nov 2025 — [Omago](https://www.omago.ai/blog/us-small-business-ai-adoption-2026); [USA Times](https://usatimes.com/census-btos-ai-adoption-rate-firm-size-sector-2026/) (secondary summaries)
+- US Chamber: 58% of small businesses use generative AI (2025); 66% use AI (2026, n=3,732) — [US Chamber 2025](https://uschamber.com/technology/empowering-small-business-the-impact-of-technology-on-u-s-small-business); [US Chamber 2026 PDF](https://www.uschamber.com/assets/documents/Empowering-Small-Business-The-Impact-of-Technology-on-U.S.-Small-Business-Small-Business-Report-2026.pdf)
+- Upwork: e-commerce management demand +130%, AI integration +178% — [Upwork](https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work)
+- Agency AI/automation pricing usually combines a one-time build fee with a monthly retainer. Ranges cited: $1,500–$5,000 setup and $500–$1,500/mo (ad-supported calculator site; unverified) — [AI agency pricing calculator](https://ai-agency-pricing-calculator.pages.dev/)
 
 ### Inferences
-- Unit economics: an AI receptionist client using 800 min/mo at $0.10–$0.15 costs $80–$120 in voice plus about $10–$30 in number/SMS/A2P. At $397–$497/mo that leaves about 65–80% gross margin. SMS follow-up and review automations have even lower COGS.
-- Sequencing: start with n8n self-hosted (a $5–$10/mo VPS) or GHL's free trial. Move to GHL Starter ($97) at the first CRM/automation client, Unlimited ($297) at more than 3 sub-accounts, and Agency Pro ($497) only at about 10 or more automation clients, where rebilling and auto-provisioning pay off. GHL also bundles social scheduling, funnels and reviews, so it can double as the agency's own CRM and posting tool.
-- Treat GHL promotion on YouTube as affiliate advertising.
+**Upsell menu with suggested pricing (judgment anchored to the figures above; validate with clients):**
+- **Creator/affiliate program management** (TikTok Shop): outreach sequences automated via n8n plus a sheet or CRM, sample tracking, creator brief templates and a weekly GMV-by-creator report. Price: $500–$1,000 setup plus $1,000–$2,500/mo, or folded into a $3k–$4k retainer with a GMV-based bonus. This undercuts the $2k–$5k managed-program band while software alone costs $49–$149.
+- **Ad creative testing sprint:** 10–20 hook/angle variants per month, naming conventions, a testing tracker, and a monthly "winners and losers" readout. Price: $750–$1,500/mo add-on, or bundled into the retainer. UGC benchmarks put each extra hook variation at $50–$100.
+- **Reporting dashboard:** automated weekly report combining TikTok Shop, Shopify and Meta/TikTok Ads data (n8n plus Google Sheets/Looker Studio or the client's existing analytics tool). Price: $500–$1,000 setup plus $150–$300/mo. Pitch it as cheaper and simpler than a $219–$549+/mo attribution SaaS for brands under about $100k/mo.
+- Sequence: lead with video (the core), add the dashboard first (it proves results and supports the performance fee), then creator outreach.
+- The founder should build these once as reusable templates (n8n workflows, report templates). Gross margin on add-ons should then exceed 80%, since tool costs are about $0–$60/mo.
 
 ### Gaps
-- Official pricing pages for GHL, n8n, Make, Zapier, Vapi and Retell were not fetched. Sources conflict in places, especially for Zapier and Make.
+- No data on what e-commerce brands specifically pay agencies for automations or dashboards. Motion (creative analytics) pricing was not found. Official Triple Whale, n8n, Make and Zapier pricing pages were not fetched.
+- TikTok's terms on automated creator messaging and scraping in Seller Center or the Affiliate Center were not researched. Verify before building outreach automation to avoid account penalties.
 
 ---
 
-## 6. What are the SMMA-relevant scams, guru traps and compliance risks?
+## 6. What are the guru traps and compliance risks for an e-commerce/UGC/TikTok Shop agency?
 
 ### Takeaway
-SMMA and "AI automation agency" coaching follows the same pattern: income screenshots and high-ticket courses sold by people who earn from the course or from affiliate commissions. Operators report that distribution (getting clients) is what kills agencies, not the tech. On compliance, two upsells carry real legal risk: outbound AI-voice calls (TCPA consent) and review automation (FTC fake-review/suppression rule, $50k+ per violation).
+Courses on SMMA, "AI automation agency" and TikTok Shop are often sold by people who earn from the course or from affiliate commissions. Operators say getting clients (distribution), not the tech, is the bottleneck. On compliance, the big risks are (1) FTC endorsement rules: creator content needs clear disclosures, and agencies can share liability; (2) the FTC reviews and testimonials rule: no fake or AI "customer" testimonials, up to about $53k per violation; (3) CAN-SPAM for cold email.
 
 ### Cited Findings
-- Operator summaries of Reddit: much "start an AI agency" content is sold by people "whose real business is selling the course." It "rhymes with the 2019 dropshipping and SMMA era." The top failure reason is that founders "fell in love with building and never solved distribution." Clients churn "after the novelty fades" when automations don't move a number they care about. "Winners sell one vertical outcome; generalists sell nothing." One or two well-fit clients in the first months is "a strong start," vs guru claims of "10 clients in your first month" — [Ciela](https://ciela.ai/blogs/is-starting-an-ai-automation-agency-worth-it-reddit); [Ciela](https://ciela.ai/blogs/ai-automation-agency-realistic-income-reddit); [Ciela](https://ciela.ai/blogs/ai-automation-agency-reddit-honest-truth) (vendor-written summaries; secondary)
-- GHL affiliates earn 40% recurring — [HighLevel](https://gohighlevel.com/affiliates)
-- FCC Declaratory Ruling (Feb 8, 2024): AI-generated voices are "artificial" under the TCPA, so calls using them need prior express consent (unless exempt). Telemarketing calls need opt-out mechanisms. The ruling is not a technology ban, but statutory damages and FCC/state AG enforcement apply — [FCC](https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal); [Orrick](https://www.orrick.com/insights/2024/02/Did-the-FCC-Really-Ban-AI-Generated-Voice-Calls-No-But-Restrictions-Apply)
-- FTC Consumer Reviews and Testimonials Rule (effective Oct 21, 2024): bans fake/AI-generated reviews, buying reviews, intimidation or threats to remove reviews, and misrepresenting displayed reviews as representative when negatives were suppressed — [FTC](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials); [FTC Q&A](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers)
-- Penalties were up to $51,744 per violation at adoption, and up to $53,088 per the Dec 2025 FTC warning-letter template. The Dec 2025 letters targeted suppression and undisclosed incentives — [FTC template](https://search.ftc.gov/system/files/ftc_gov/pdf/2025-Fake-Review-Warning-Template.pdf)
-- SMMA contracts should not turn estimated results into binding guarantees — [Sprintlaw](https://sprintlaw.co.uk/articles/what-to-include-in-a-uk-digital-marketing-agency-service-agreement/) (UK source; principle applies generally)
+**Guru traps**
+- Reddit-sourced summaries: much "start an AI agency" content is sold by people "whose real business is selling the course." It "rhymes with the 2019 dropshipping and SMMA era." The top failure is founders who "never solved distribution." Clients churn when the work doesn't move a number they care about. One or two well-fit clients in the first months is "a strong start," vs guru claims of "10 clients in your first month" — [Ciela](https://ciela.ai/blogs/is-starting-an-ai-automation-agency-worth-it-reddit); [Ciela](https://ciela.ai/blogs/ai-automation-agency-realistic-income-reddit); [Ciela](https://ciela.ai/blogs/ai-automation-agency-reddit-honest-truth) (vendor-written secondary summaries)
+- GoHighLevel pays affiliates 40% recurring plus a 5% second tier — [HighLevel](https://gohighlevel.com/affiliates)
+
+**FTC Endorsement Guides (revised; effective July 26, 2023)**
+- The revisions address the liability of advertisers, endorsers and third parties such as ad agencies. Sponsoring advertisers are liable for deceptive endorsements, and influencers and intermediaries may also be liable — [Kirkland & Ellis](https://kirkland.com/publications/kirkland-alert/2023/07/federal-trade-commission-releases-first-updates-to-endorsement-guides-in-14-years); [Perkins Coie](https://perkinscoie.com/en/news-insights/ftc-finalizes-updated-guidance-for-influencer-and-consumer-review-programs.html)
+- "Clear and conspicuous" now means "difficult to miss." A disclosure only in a video's text description can be insufficient on video-first platforms, and built-in platform branded-content tools may not be enough on their own — [Marketing Dive](https://www.marketingdive.com/news/what-brands-should-know-ftc-updated-endorsement-guides/690427/); [The Fashion Law](https://www.thefashionlaw.com/what-to-know-now-that-the-ftc-has-updated-its-endorsements-guides/)
+- Reposting third-party endorsements or UGC needs disclosures. Brands should have reasonable programs to train and monitor influencers. Contracts requiring compliance don't remove brand liability — [The Fashion Law](https://www.thefashionlaw.com/what-to-know-now-that-the-ftc-has-updated-its-endorsements-guides/); [Perkins Coie](https://perkinscoie.com/en/news-insights/ftc-finalizes-updated-guidance-for-influencer-and-consumer-review-programs.html)
+
+**FTC Consumer Reviews and Testimonials Rule (effective Oct 21, 2024)**
+- The rule bans reviews or testimonials that misrepresent that they come from someone who doesn't exist (including AI-generated fakes) or who had no actual experience with the product. It also bans buying reviews and certain review suppression — [FTC press release](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials); [FTC Q&A](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers)
+- Civil penalties were up to $51,744 per violation at adoption, and up to $53,088 per the FTC's Dec 2025 warning-letter template. The Dec 2025 letters targeted suppression and undisclosed incentives — [FTC template](https://search.ftc.gov/system/files/ftc_gov/pdf/2025-Fake-Review-Warning-Template.pdf)
+- Estimated results should not become guarantees in agency contracts — [Sprintlaw](https://sprintlaw.co.uk/articles/what-to-include-in-a-uk-digital-marketing-agency-service-agreement/) (UK; principle general)
 
 ### Inferences
-- Rules for the founder: AI voice only for inbound calls (the client's own callers). Prospect by manual calls, CAN-SPAM-compliant email, DMs and in person. Review requests go to every customer, with no incentives and no rating-based routing (Google also restricts "review gating"; verify the current policy). Never write or buy reviews for clients. Never promise follower counts or revenue.
-- Course red flags: income claims without expenses, "done-for-you clients," $2k–$10k coaching before first revenue, and mandatory affiliate tools. Under the founder's rule (spend only with measurable return), no course comes before the first paying client.
+- Agency rules: every paid or gifted creator post gets an on-screen or spoken disclosure plus the platform's branded-content toggle. "Testimonial-style" UGC uses creators who actually used the product. AI avatars are never presented as real customers. Never buy reviews or seed fake comments. Keep product claims (especially supplements and skincare) to what the brand can substantiate, and get claims approved in writing by the brand.
+- For outreach: CAN-SPAM-compliant cold email to brands and creators (real identity, physical address, working opt-out), and manual DMs within platform limits. No AI-voice outbound calls, which require prior express consent under the FCC's Feb 2024 TCPA ruling — [FCC](https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal).
+- Course red flags: income screenshots with no expenses, "done-for-you clients," $2k–$10k coaching before first revenue, and pressure to buy affiliate tools. Under the founder's rule, no course comes before the first paying client.
 
 ### Gaps
-- No primary Reddit threads, Google review-gating policy, state mini-TCPA laws or state AI-disclosure laws were retrieved.
+- TikTok Shop's own content and affiliate policies (prohibited claims, AI-generated content labels) and FTC health-claim substantiation rules were not researched in this session. Primary Reddit threads were not retrieved.
 
 ---
 
 ## 7. How do freelancers move from gigs to an agency/productized offer?
 
 ### Takeaway
-The documented path runs: fixed-price packaged deliverables, then monthly subscription retainers, then SOPs and subcontractors. Unlimited or fixed-volume design and video subscriptions are the best-documented models. Revenue examples are self-reported and survivorship-biased.
+The documented path runs: fixed-price packaged deliverables, then monthly subscriptions or retainers, then SOPs and subcontractors. Unlimited or fixed-volume design and video subscriptions are the best-documented models (self-reported revenues). TikTok Shop agencies already sell productized pieces: shop setup ($995), creator program build ($795), LIVE ($595).
 
 ### Cited Findings
-- Productized examples: unlimited design (Designjoy) and unlimited or flat-rate video editing (Video Husky, Pixelbull, Content Creator's Lounge) — [Assembly](https://assembly.com/blog/productized-service-examples); [ManyRequests](https://manyrequests.com/blog/6-profitable-models-of-productized-services); [Starter Story](https://www.starterstory.com/data/productized-services)
-- Reported revenue: Designjoy about $60k/mo (unverified) — [Indie Hackers](https://www.indiehackers.com/post/a-primer-on-productized-services-ghPE2maKn2m7PA6GtPZ3). Video Husky about $80k/mo (estimated) — [Starter Story](https://www.starterstory.com/data/productized-services). High-end design subscriptions run about $5k–$8k/mo — [Copyblogger](https://copyblogger.com/productized-services/)
-- Short-form video already sells as monthly bundles ($800–$2,500/mo for 4–8 videos) — [Fluxnote](https://fluxnote.io/guides/pricing-short-form-video-content)
-- Platforms are shifting toward higher-value work: Upwork's GSV per client hit a record $5,418, and Fiverr is moving toward $1,000+ projects — [Upwork IR](https://investors.upwork.com/news-releases/news-release-details/upwork-reports-third-quarter-2026-financial-results); [Fiverr call](https://fool.com/earnings/call-transcripts/2026/10/30/fiverr-fvrr-q3-2026-earnings-call-transcript/)
+- Productized examples: unlimited design (Designjoy) and unlimited or flat-rate video editing (Video Husky, Pixelbull) — [Assembly](https://assembly.com/blog/productized-service-examples); [ManyRequests](https://manyrequests.com/blog/6-profitable-models-of-productized-services); [Starter Story](https://www.starterstory.com/data/productized-services)
+- Reported revenue: Designjoy about $60k/mo (unverified); Video Husky about $80k/mo (estimated) — [Indie Hackers](https://www.indiehackers.com/post/a-primer-on-productized-services-ghPE2maKn2m7PA6GtPZ3); [Starter Story](https://www.starterstory.com/data/productized-services)
+- Fixed-price TikTok Shop modules: Evolve lists $995 shop setup, $795 creator program build and $595 LIVE — [Evolve](https://evolveamz.com/tiktok-shop-agency-pricing/)
+- Short-form video bundles: $800–$2,500/mo for 4–8 videos — [Fluxnote](https://fluxnote.io/guides/pricing-short-form-video-content)
 
 ### Inferences
-- SMMA progression: (1) platform and warm-network gigs (video edits, Reels packages); (2) one productized retainer, e.g., "12 short-form videos + posting + monthly report" at $1,000–$2,000/mo for one niche; (3) automation add-ons (Section 4) to raise revenue per client and switching costs; (4) SOPs, templates and editing presets, then subcontract editors and VAs to free the founder for sales; (5) GHL SaaS mode only at about 10+ automation clients.
-- The founder's own content (documenting client results on TikTok/YouTube) is the lead source most SMMA beginners lack.
+- Progression for the founder: (1) platform and warm-network gigs (product videos, hook packs); (2) the $1k–$2k pilot as the productized entry offer; (3) a $2k–$4k retainer with a defined monthly volume (e.g., 20–30 videos plus a testing readout plus a creator-outreach quota); (4) add a dashboard and creator management, then a performance kicker; (5) SOPs, editing presets and n8n templates, then subcontract editors and a creator coordinator to free the founder for sales.
+- The founder's own TikTok, documenting product-video breakdowns and results, is the lead source most competitors lack, and also serves as the portfolio.
 
 ### Gaps
-- No systematic success or failure data for freelancers who productize. Designjoy's current price was not confirmed.
+- No systematic success or failure data for productized creative agencies.
 
 ---
 
-## 8. What is the $0 → $100k/yr math for this SMMA?
+## 8. What is the $0 → $100k/yr math for this agency?
 
 ### Takeaway
-$100k/yr is about $8,333/mo in revenue. It is reachable with about 6–9 social/video retainers at $950–$1,400/mo, or fewer retainers plus automation add-ons. Marketplace hourly work alone needs about $75–$100+/hr effective. Plan for platform fees, tools, churn and 15.3% self-employment tax: $100k revenue is not $100k take-home.
+$100k/yr is about $8,333/mo. The plan's math holds on paper: 3–4 clients at $2k–$4k/mo plus pilots and performance fees. The binding constraints are founder production capacity, client churn (TikTok Shop brands are volatile), and keeping creator costs out of pilot pricing. Plan for 15.3% self-employment tax.
 
 ### Cited Findings
-- Fees: Upwork 0–15%; Fiverr 20% — [Upwork Help Center](https://support.upwork.com/hc/en-us/articles/211062538); [FreelanceAtlas](https://freelanceatlas.com/fiverr-fees-for-sellers/)
-- Price points: SMM retainers $500–$2,500/mo; short-form video $800–$2,500/mo packages; Meta ads management $1,500–$3,500/mo — [dev.to](https://dev.to/fermainpariz/how-much-should-you-charge-for-social-media-management-2026-pricing-guide-312k); [Fluxnote](https://fluxnote.io/guides/pricing-short-form-video-content); [Superscale](https://superscale.ai/learn/meta-ads-management-cost/)
-- Self-employment tax is 15.3% (12.4% Social Security to the $184,500 2026 wage base, plus 2.9% Medicare uncapped) — [Journal of Accountancy](https://www.journalofaccountancy.com/news/2025/oct/social-security-wage-base-and-cola-announced-for-2026/)
-- Voice COGS are about $0.07–$0.15/min — [Dupple](https://dupple.com/learn/retell-ai-pricing); [Telnyx](https://telnyx.com/resources/vapi-pricing)
+- Price anchors: UGC $150–$500/video; creator-management retainers $2k–$5k/mo; TikTok Shop agencies $2k–$40k/mo plus 5–20% of creator revenue or 10–30% of GMV — [Toptal](https://www.toptal.com/creator/post/how-much-do-ugc-creators-charge-per-video); [Hubfluence](https://www.hubfluence.io/blog/tiktok-shop-creator-management-cost); [MarketerHire](https://marketerhire.com/blog/tiktok-shop-marketing-agency); [FiveX](https://www.fivex.com/blog/tiktok-shop-agency-pricing-profit-control/)
+- Platform fees: Upwork 0–15%; Fiverr 20% — [Upwork Help Center](https://support.upwork.com/hc/en-us/articles/211062538); [FreelanceAtlas](https://freelanceatlas.com/fiverr-fees-for-sellers/)
+- SE tax is 15.3% (12.4% Social Security to the $184,500 2026 wage base, plus 2.9% Medicare) — [Journal of Accountancy](https://www.journalofaccountancy.com/news/2025/oct/social-security-wage-base-and-cola-announced-for-2026/)
 
 ### Inferences
-**Scenarios (arithmetic on cited price points; illustrative, not predictions):**
-- Marketplace hourly: $50/hr minus 10% fee = $45/hr, so about 2,220 billable hours/yr (about 46/week), which is unrealistic. At $100/hr effective it takes about 1,000–1,100 hours (about 22/week), feasible only with a strong profile.
-- Pure SMMA retainers: 9 × $950 = $8,550/mo; 6 × $1,400 = $8,400/mo; 4 × $2,100 = $8,400/mo.
-- SMMA + upsells (the recommended model): 6 retainers × $1,200 = $7,200, plus 4 automation add-ons × $250 = $1,000, plus about 1 setup/mo × $750 = $750, totaling about $8,950/mo.
-- Costs: tools (GHL $97–$297, editing/design software, scheduling) about $200–$500/mo; subcontract editors when capacity runs out at about $15–$40/video (assumed offshore rates, unsourced). Aim for 60–75% gross margin.
-- Churn drag: at an assumed (unsourced) 5–8%/mo churn, a 9-client book loses about 0.5–0.7 clients/mo. Reaching $8.3k/mo takes about 1.5–2 net new clients/month for 6–9 months.
-- Tax on $100k net profit: SE tax ≈ $100,000 × 92.35% × 15.3% ≈ $14,130 (half deductible), plus federal and state income tax, reduced by the standard deduction and the 20% QBI deduction. Rough take-home before state tax is likely $70k–$80k. Confirm with a CPA.
+**Scenarios (arithmetic; illustrative, not predictions):**
+- Plan base case: 3 retainers × $3,000 = $9,000/mo, or 4 × $2,200 = $8,800/mo.
+- Mixed: 2 retainers × $3,000 + 2 pilots/mo × $1,500 + a performance fee of 5% on $20k attributable sales = $6,000 + $3,000 + $1,000 = $10,000/mo.
+- Performance-fee reality: 5% of $10k attributable monthly sales is only $500. The hybrid deal matters only with brands doing $50k+/mo where the agency can credibly claim $20k+ of sales. Treat it as upside.
+- Capacity: 3–4 retainers × 20–30 videos = 60–120 videos/mo. That likely exceeds one person's sustainable output alongside sales, so a subcontract editor (rates not sourced) is needed by about client 3.
+- Platform-only alternative: $50/hr minus 10% fee ≈ $45/hr, so about 2,220 billable hours/yr, which is unrealistic. Platforms are for acquisition, not the end state.
+- Churn: with an assumed (unsourced) 5–10%/mo churn, a 4-client book loses a client every 3–5 months. Keep a pipeline producing about 1 new pilot per month.
+- Tax on $100k net profit: SE tax ≈ $100,000 × 92.35% × 15.3% ≈ $14,130 (half deductible), plus income tax reduced by the standard deduction and the 20% QBI deduction. Rough take-home before state tax is likely $70k–$80k. Confirm with a CPA.
 
 ### Gaps
-- No sourced churn benchmarks for SMMA retainers, and no sourced rates for offshore subcontract editors.
+- No sourced churn data for e-commerce or TikTok Shop agency clients. No sourced subcontract editor rates. No data on typical attributable-sales share for creative agencies.
 
 ---
 
-## 9. What US business basics does the founder need to start the agency: sole proprietor vs LLC, EIN, bank account, contracts, invoicing/payments, self-employment tax and quarterly estimates?
+## 9. What US business basics does the founder need: sole proprietor vs LLC, EIN, bank account, contracts and service agreements, invoicing/Stripe, self-employment tax and quarterly estimates?
 
 ### Takeaway
-The founder can start legally today as a sole proprietor, with a free IRS EIN and a separate free business checking account. Form a home-state LLC ($35–$500 filing, more in some states, e.g., California's $800/yr) once revenue is steady or before signing larger clients. A single-member LLC changes liability, not federal tax, by default, and no FinCEN BOI filing is required. Use a written service agreement for every client. Bill retainers in advance via Stripe ACH (0.8%, $5 cap) rather than card (2.9% + 30¢). Set aside about 25–30% for taxes, paid quarterly on Apr 15, Jun 15, Sep 15 and Jan 15.
+Start today as a sole proprietor with a free IRS EIN and a separate business checking account. Form a home-state LLC ($35–$500 filing, plus California's $800/yr) once revenue is steady or before signing larger brands. A single-member LLC changes liability, not federal tax, by default, and no FinCEN BOI filing is required. Use a written service agreement covering scope, usage rights, performance-fee attribution and FTC compliance. Bill in advance via Stripe ACH (0.8%, $5 cap) rather than card (2.9% + 30¢). Set aside 25–30% for taxes, paid quarterly on Apr 15, Jun 15, Sep 15 and Jan 15.
 
 ### Cited Findings
-**Entity: sole proprietor vs LLC**
-- LLC filing fees: Montana $35 (lowest) to Massachusetts $500 (highest; $500 annual report). California: $70 filing + $800/yr franchise tax regardless of income — [ZenBusiness](https://www.zenbusiness.com/filing-fees/); [HowToStartAnLLC](https://howtostartanllc.com/cost-to-form-an-llc/llc-annual-fees-by-state) (verify with your Secretary of State)
-- A single-member LLC is taxed as a disregarded entity by default. Like a sole proprietorship, the owner reports on their own return (Schedule C) — [HowToStartAnLLC](https://howtostartanllc.com/what-is-an-ein/does-a-single-member-llc-need-an-ein)
-- BOI: FinCEN's March 26, 2025 interim final rule exempted all domestic companies. The final rule (issued Aug 11, 2026, effective Aug 14, 2026) made that permanent. Some litigation reportedly continues — [Federal Register](https://www.federalregister.gov/documents/2025/03/26/2025-05199/beneficial-ownership-information-reporting-requirement-revision-and-deadline-extension); [Morrison Foerster](https://www.mofo.com/resources/insights/260820-fincen-ends-beneficial-ownership-reporting); [KPMG](https://kpmg.com/us/en/articles/2026/cta-beneficial-ownership-info-boi-reporting-fincen-final-rule.html)
+**Entity**
+- LLC filing fees run from Montana $35 to Massachusetts $500 (plus a $500 annual report). California: $70 plus an $800/yr franchise tax regardless of income — [ZenBusiness](https://www.zenbusiness.com/filing-fees/); [HowToStartAnLLC](https://howtostartanllc.com/cost-to-form-an-llc/llc-annual-fees-by-state) (verify with the Secretary of State)
+- A single-member LLC is a disregarded entity by default and reports like a sole proprietorship — [HowToStartAnLLC](https://howtostartanllc.com/what-is-an-ein/does-a-single-member-llc-need-an-ein)
+- BOI: FinCEN's March 26, 2025 interim final rule exempted domestic companies. The final rule, issued Aug 11, 2026 and effective Aug 14, 2026, made the exemption permanent (some litigation reportedly continues) — [Federal Register](https://www.federalregister.gov/documents/2025/03/26/2025-05199/beneficial-ownership-information-reporting-requirement-revision-and-deadline-extension); [Morrison Foerster](https://www.mofo.com/resources/insights/260820-fincen-ends-beneficial-ownership-reporting); [KPMG](https://kpmg.com/us/en/articles/2026/cta-beneficial-ownership-info-boi-reporting-fincen-final-rule.html)
 
 **EIN and bank account**
-- The IRS issues EINs free online, with immediate issuance if approved, for businesses with a US principal place of business. Form the LLC with the state before applying — [IRS: Apply for an EIN online](https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online); [IRS: Get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number). Never pay a third party for an EIN — [Girlboss](https://girlboss.com/blogs/read/get-an-ein-free-from-the-irs)
-- A disregarded single-member LLC with no employees or excise tax liability can use the owner's SSN for federal tax, but sources conflict on whether an EIN is "needed." Banks commonly ask for one to open a business account, and an EIN is required to hire employees — [HowToStartAnLLC](https://howtostartanllc.com/what-is-an-ein/does-a-single-member-llc-need-an-ein); [Shopify](https://shopify.com/blog/how-to-get-ein-number-for-llc)
+- EINs are free from the IRS online and issued immediately if approved, for businesses with a US principal place of business. Form the LLC with the state first — [IRS: apply online](https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online); [IRS: Get an EIN](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number). Never pay a third party for one — [Girlboss](https://girlboss.com/blogs/read/get-an-ein-free-from-the-irs)
+- A disregarded single-member LLC without employees can use the owner's SSN for federal tax (sources conflict on whether an EIN is "needed"). Banks commonly ask for an EIN for a business account, and one is required to hire employees — [HowToStartAnLLC](https://howtostartanllc.com/what-is-an-ein/does-a-single-member-llc-need-an-ein); [Shopify](https://shopify.com/blog/how-to-get-ein-number-for-llc)
 
-**Contracts and service agreements (practitioner guidance, not legal advice)**
-- An agency agreement or SLA should spell out deliverables, responsibilities and who answers for each element — [Agorapulse](https://agorapulse.com/blog/social-media-marketing-contract); [Ironclad](https://ironcladapp.com/journal/contracts/social-media-management-contract)
-- Ownership of content and rights is "one of the most negotiated clauses," so don't leave it to assumption — [Mondaq](https://mondaq.com/unitedstates/social-media/1487020/special-protections-every-social-media-management-contract-should-have)
-- Termination should set out an exit route and require handover of content assets, account credentials and analytics within a set number of business days after notice — [Agorapulse](https://agorapulse.com/blog/social-media-marketing-contract); [Mondaq](https://mondaq.com/unitedstates/social-media/1487020/special-protections-every-social-media-management-contract-should-have)
-- Keep agency fees separate from ad spend and third-party costs. Add approval and turnaround clauses, since delays often come from missing client materials or sign-off. Estimated results should not become guarantees — [Sprintlaw](https://sprintlaw.co.uk/articles/what-to-include-in-a-uk-digital-marketing-agency-service-agreement/) (UK; principles general)
+**Contracts (practitioner guidance, not legal advice)**
+- Spell out deliverables, responsibilities and who answers for each element — [Agorapulse](https://agorapulse.com/blog/social-media-marketing-contract); [Ironclad](https://ironcladapp.com/journal/contracts/social-media-management-contract)
+- Ownership and rights is "one of the most negotiated clauses," so separate the types of rights — [Mondaq](https://mondaq.com/unitedstates/social-media/1487020/special-protections-every-social-media-management-contract-should-have)
+- Termination should set an exit route, with handover of content assets, credentials and analytics within set business days — [Agorapulse](https://agorapulse.com/blog/social-media-marketing-contract)
+- Keep agency fees separate from ad spend and third-party costs. Add approval and turnaround clauses. No guaranteed results — [Sprintlaw](https://sprintlaw.co.uk/articles/what-to-include-in-a-uk-digital-marketing-agency-service-agreement/) (UK; principles general)
+- UGC usage rights are priced by duration and type (organic vs paid/whitelisting vs perpetual buyout) — [Billo](https://billo.app/blog/ugc-rates/); [Xolo](https://blog.xolo.io/top-ugc-creator-pricing-guide-with-rate-examples)
+- Brands and agencies can be liable for creator non-disclosure. Contracts requiring compliance don't eliminate liability, and monitoring programs are expected — [The Fashion Law](https://www.thefashionlaw.com/what-to-know-now-that-the-ftc-has-updated-its-endorsements-guides/)
 
-**Invoicing and payments**
-- Stripe US: domestic cards 2.9% + 30¢; ACH Direct Debit 0.8% capped at $5; Stripe Invoicing about 0.4% per paid invoice capped at $2 (verify) — [Stripe pricing](https://stripe.com/pricing); [NerdWallet](https://www.nerdwallet.com/business/software/learn/stripe-fees)
+**Payments**
+- Stripe US: cards 2.9% + 30¢; ACH Direct Debit 0.8% capped at $5; Invoicing about 0.4% per paid invoice capped at $2 (verify) — [Stripe pricing](https://stripe.com/pricing); [NerdWallet](https://www.nerdwallet.com/business/software/learn/stripe-fees)
 
-**Self-employment tax, 1099s, QBI and quarterly estimates**
-- SE tax is 15.3% (12.4% SS up to $184,500 in 2026; 2.9% Medicare uncapped). The 2026 max SS portion is $22,878. The 2027 wage base is reported as $192,300 (verify; another source called $190,200 a projection) — [Journal of Accountancy](https://www.journalofaccountancy.com/news/2025/oct/social-security-wage-base-and-cola-announced-for-2026/); [SelfEmployed.com](https://www.selfemployed.com/?p=74741); [Doeren](https://www.doeren.com/viewpoint/social-security-wage-base-increases-for-2027)
-- SE tax applies to 92.35% of net SE earnings, half is deductible, and it is owed at $400+ net SE earnings (long-standing rules; page not re-verified this session) — [IRS SE tax page](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
-- Estimated tax due dates: April 15, June 15, September 15 and January 15 of the next year (next business day if on a weekend or holiday). Jan 15, 2027 is the final 2026 payment — [IRS Publication 505](https://www.irs.gov/publications/p505)
-- Safe harbors (Pub 505 / Form 2210; long-standing rules, not re-verified): pay 100% of last year's tax (110% if prior AGI > $150k) or 90% of this year's. No underpayment penalty applies if the prior full year's tax liability was zero (US citizen or resident) — [IRS Publication 505](https://www.irs.gov/publications/p505)
-- 1099-NEC/MISC threshold is $2,000 for 2026 payments (was $600; indexed from 2027). 1099-K is back to $20,000 and 200 transactions (not indexed). All income is taxable with or without a 1099 — [Patriot Software](https://www.patriotsoftware.com/blog/accounting/1099-reporting-threshold/); [CPA Practice Advisor](https://cpapracticeadvisor.com/2025/07/30/one-big-beautiful-bill-act-changes-1099-thresholds/165863/); [IRS](https://www.irs.gov/node/158061)
-- The QBI (199A) deduction is permanent at 20% under OBBBA. A $400 minimum deduction applies from 2026 for ≥$1,000 of active QBI, and phase-ins widened to $75k (single) and $150k (joint) — [RSM](https://www.rsmus.com/insights/services/business-tax/obbba-tax-qbi-deduction); [TXCPA](https://www.tx.cpa/news-publications/news-announcements/article/2025/07/14/key-updates-to-the-section-199a-qualified-business-income-qbi-deduction-under-the-obbba)
+**Taxes**
+- SE tax is 15.3% (12.4% SS up to $184,500 in 2026, plus 2.9% Medicare uncapped). The 2026 max SS portion is $22,878. The 2027 wage base is reported as $192,300 (verify) — [Journal of Accountancy](https://www.journalofaccountancy.com/news/2025/oct/social-security-wage-base-and-cola-announced-for-2026/); [SelfEmployed.com](https://www.selfemployed.com/?p=74741); [Doeren](https://www.doeren.com/viewpoint/social-security-wage-base-increases-for-2027)
+- SE tax applies to 92.35% of net SE earnings, half is deductible, and it is owed at $400+ net SE earnings (long-standing rules; not re-verified this session) — [IRS SE tax page](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes)
+- Estimated tax due dates: April 15, June 15, September 15 and January 15 (next business day if on a weekend or holiday). Jan 15, 2027 is the final 2026 payment. Safe harbors: 100% of last year's tax (110% if AGI > $150k) or 90% of this year's. No penalty if the prior full year's liability was zero (long-standing rules; not re-verified) — [IRS Publication 505](https://www.irs.gov/publications/p505)
+- 1099-NEC/MISC threshold is $2,000 for 2026 payments (was $600; indexed from 2027). 1099-K is back to $20,000 and 200 transactions. All income is taxable regardless — [Patriot Software](https://www.patriotsoftware.com/blog/accounting/1099-reporting-threshold/); [CPA Practice Advisor](https://cpapracticeadvisor.com/2025/07/30/one-big-beautiful-bill-act-changes-1099-thresholds/165863/); [IRS](https://www.irs.gov/node/158061)
+- QBI deduction permanent at 20% (OBBBA). From 2026, a $400 minimum applies for ≥$1,000 of active QBI, and phase-ins widened to $75k/$150k — [RSM](https://www.rsmus.com/insights/services/business-tax/obbba-tax-qbi-deduction); [TXCPA](https://www.tx.cpa/news-publications/news-announcements/article/2025/07/14/key-updates-to-the-section-199a-qualified-business-income-qbi-deduction-under-the-obbba)
 
 ### Inferences
-**Setup checklist (in order; about $0 until the LLC):**
-1. Choose a working agency name and check that the domain and social handles are free. If operating under a name other than your own as a sole proprietor, file a DBA if your state or county requires one (fees vary).
-2. Get a free EIN at irs.gov, so you give clients an EIN instead of your SSN on W-9s.
-3. Open a free business checking account and route all income and expenses through it.
-4. Set up Stripe with ACH enabled. Bill retainers monthly in advance, and collect setup fees 50–100% upfront.
-5. Open a tax savings account and move 25–30% of each payment there. Pay quarterly estimates (the next due date is Jan 15, 2027 for 2026 income).
-6. Form a home-state LLC once revenue is steady (e.g., more than $2k–$3k/mo) or before a larger client signs. Avoid "cheap" out-of-state LLCs, which usually require foreign registration in the home state anyway. Then get a new EIN for the LLC and update Stripe and the bank.
-7. Consider an S-corp election only when net profit is consistently around $60k–$80k+ (common CPA rule of thumb; confirm with a CPA).
-8. Track expenses for Schedule C (software, a home-office share, equipment, contractors). Collect W-9s from contractors and issue 1099-NECs at $2,000+ per contractor per year.
+**Setup checklist (about $0 until the LLC):**
+1. Choose an agency name, check that the domain and handles are free, and file a DBA if your state or county requires one for a sole proprietor using a trade name.
+2. Get a free EIN at irs.gov and give it on W-9s instead of your SSN.
+3. Open a free business checking account and run all money through it.
+4. Set up Stripe with ACH. Collect pilots 100% upfront, bill retainers monthly in advance, and bill performance fees monthly in arrears.
+5. Open a tax savings account and move 25–30% of every payment there. Pay quarterly (next: Jan 15, 2027 for 2026 income).
+6. Form a home-state LLC once revenue is steady (e.g., >$2k–$3k/mo) or before signing larger brands. Avoid out-of-state "cheap LLC" setups. Get a new EIN and update Stripe and the bank.
+7. Consider an S-corp election only at consistent net profit of about $60k–$80k+ (common CPA rule of thumb; confirm with a CPA).
+8. Collect W-9s from subcontract editors and paid creators, and issue 1099-NECs at $2,000+ per person per year.
 
-**Service agreement must-haves for an SMMA (synthesized; have a lawyer review the template):** scope (platforms, number of posts/videos, revisions, response times); client duties (raw footage, approvals within X business days, brand access); fees, billing in advance, late fees, and ad spend billed separately or paid directly by the client; term, auto-renewal and 30-day termination notice, with a minimum term (e.g., 3 months) for setups; ownership (client owns accounts, ad accounts and paid-for final content on full payment; agency keeps templates, workflows and know-how; portfolio-use permission); handover of credentials and assets on exit; no guarantee of results; FTC endorsement/disclosure compliance; the client's responsibility for consent on texts and calls sent through automations (TCPA) and for its own review practices; confidentiality; limitation of liability (e.g., capped at fees paid in the prior 3 months); governing law and dispute resolution.
+**Service agreement must-haves for an e-commerce creative agency (synthesized; have a lawyer review):**
+- Scope: videos per month, formats, hook variants, revision rounds, turnaround, and the client's duty to ship product samples and approve within X business days.
+- Fees: pilot paid upfront, retainer in advance, late fees. Ad spend, creator commissions and sample costs paid directly by the client.
+- Performance fee: define "attributable sales" (e.g., TikTok Shop affiliate dashboard GMV from agency-recruited creators, agency-made Spark Ads, or tracked links/codes), net of returns and refunds, the reporting source, the payment date and the cap or term.
+- Content ownership and usage: the client gets a license or ownership of final videos on full payment, with the scope of paid-ads usage, whitelisting/Spark Ads and duration stated. Third-party creator rights pass through only as far as the creator's own agreement grants them. The agency keeps templates, workflows and portfolio rights.
+- Compliance: allocate FTC disclosure duties to creators and posts, require written brand approval of product claims, and state that the client warrants claim substantiation.
+- Term: minimum term for retainers (e.g., 3 months), 30-day termination notice, and handover of assets and credentials on exit.
+- No guaranteed sales or views. Limitation of liability (e.g., capped at fees paid in the prior 3 months). Confidentiality. Governing law.
 
 ### Gaps
-- No US lawyer-drafted SMMA template was retrieved, and the limitation-of-liability guidance found was thin. The founder's state, and so its LLC fees, DBA rules and state tax, is unknown. The 2026 standard deduction and brackets were not retrieved.
+- No US lawyer-drafted agency or UGC template was retrieved, and liability-cap guidance was thin. The founder's state is unknown, so state LLC fees, DBA rules and state tax are not covered. The 2026 standard deduction and brackets were not retrieved.
 
 ---
 
-## 10. What 90-day launch plan fits this founder's SMMA, including startup costs and time to first dollar?
+## 10. What 90-day launch plan fits this founder, including startup costs and time to first dollar?
 
 ### Takeaway
-Start on about $0–$150. Run fast-cash short-form video and social gigs (warm network, local businesses, Upwork/Fiverr) in parallel with building one niche productized SMMA retainer. Add automation upsells once 2–3 retainer clients exist. Use the founder's own content to generate inbound leads. Reinvest only from revenue. No reliable data exists on time to first dollar, so the targets below are judgment, not forecasts.
+Start on about $0–$150. In the first 2–3 weeks, build proof by making product videos on the founder's own TikTok (ideally as a TikTok Shop affiliate) and land 1–2 paid gigs via Upwork/Fiverr and direct outreach. In weeks 3–8, sell $1k–$2k pilots to TikTok Shop and DTC brands. By day 90, convert pilots into $2k–$4k retainers and add a dashboard or creator-outreach upsell. No reliable data exists on time to first dollar, so all targets are judgment.
 
 ### Cited Findings
-- Startup costs: Upwork Connects $0.15 each (about $0.90–$3.60/proposal), Freelancer Plus about $19.99/mo, Fiverr free to list (20% at sale, 14-day clearance), n8n self-hosted free, voice AI pay-per-minute, GHL from $97/mo, LLC $35–$500 — [Upwex](https://upwex.io/blog/upwork-fees/); [FreelanceAtlas](https://freelanceatlas.com/fiverr-fees-for-sellers/); [CloudZero](https://www.cloudzero.com/blog/n8n-pricing/); [GHLDesk](https://ghldesk.com/gohighlevel-pricing/); [ZenBusiness](https://www.zenbusiness.com/filing-fees/)
-- AI video generation/editing is the fastest-growing skill on Upwork (+329%) — [Upwork](https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work)
-- Upwork: start small to earn the first 5-star review; keep a focused profile and portfolio; the Availability Badge brings up to 70% more invites — [Upwork](https://www.upwork.com/resources/new-freelancer-tips)
-- Beginner SMM retainers run $500–$1,200/mo per client — [dev.to](https://dev.to/fermainpariz/how-much-should-you-charge-for-social-media-management-2026-pricing-guide-312k)
-- Missed-call rates are 14–32% in key local verticals — [CallRail](https://www.callrail.com/blog/missed-calls-cost-businesses-more-than-ever)
-- Outbound AI-voice calls need prior express consent — [FCC](https://www.fcc.gov/document/fcc-makes-ai-generated-voices-robocalls-illegal)
+- Startup costs: Connects $0.15 each (about $0.90–$3.60/proposal), Freelancer Plus about $19.99/mo, Fiverr free to list (20% at sale; 14-day clearance), n8n self-hosted free, AfterShip affiliate tool $49/mo, GHL from $97/mo, LLC $35–$500 — [Upwex](https://upwex.io/blog/upwork-fees/); [FreelanceAtlas](https://freelanceatlas.com/fiverr-fees-for-sellers/); [CloudZero](https://www.cloudzero.com/blog/n8n-pricing/); [AfterShip](https://www.aftership.com/pricing/affiliates); [GHLDesk](https://ghldesk.com/gohighlevel-pricing/); [ZenBusiness](https://www.zenbusiness.com/filing-fees/)
+- Brands on Upwork ask for per-video rates and retainer quotes with past revenue results — [Upwork job](https://www.upwork.com/freelance-jobs/apply/Freelance-TikTok-Shop-Specialist_~022069010867042268842/); [Upwork job](https://www.upwork.com/freelance-jobs/apply/UGC-Content-Creator-for-Lifestyle-Brand_~021986132631625380585)
+- Fiverr TikTok Shop sellers lead with their own affiliate sales results — [Fiverr gig](https://fiverr.com/monicalopezprod/create-tiktok-shop-ugc-videos-for-your-product)
+- Upwork: start small to earn the first 5-star review; the Availability Badge brings up to 70% more invites — [Upwork](https://www.upwork.com/resources/new-freelancer-tips)
+- AI video generation/editing demand +329% YoY on Upwork — [Upwork](https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work)
 
 ### Inferences
-**Days 1–14: setup and first cash (budget about $0–$100)**
-- Pick one niche with visual, local, high-ticket work and a reason to post: e.g., med spas, home services (HVAC, roofing, remodeling), dentists, gyms, or real estate agents.
-- Build a portfolio in 3–5 days: re-edit 5–10 sample short-form videos for niche businesses (with permission or from your own footage), plus one 60–90 second demo of a missed-call text-back and review-request flow built on n8n or a GHL trial.
-- Upwork: a specialized profile ("short-form video editor and Reels/TikTok content for [niche] businesses"), the Availability Badge on, and 3–5 tailored proposals per day on fixed-price video jobs using free Connects (at most $20–$40 top-up). Fiverr: 2–3 packaged gigs at $100+ (e.g., "5 Reels edited with captions and hooks").
-- Warm outreach: message 50 people (network plus local owners) with a starter offer, e.g., 4 short videos for $400–$600, or a 2-week "content sprint" trial.
-- Get a free EIN, open a free business checking account, and set up Stripe.
-- Target: first $300–$1,000 collected by day 14–21.
+**Days 1–14: proof and first cash (budget about $0–$100)**
+- Pick 1–2 product categories where demos sell and margins support retainers (e.g., beauty/skincare, home/kitchen gadgets, supplements with caution on claims, pet). Avoid dropshippers and print-on-demand, per the plan.
+- Make 10–15 sample product videos (hooks, demos, problem/solution, "3 reasons" formats) with 2–3 hook variants each. Post them on the founder's TikTok, joining TikTok Shop's affiliate program if eligible, so the portfolio includes real views and, ideally, affiliate sales screenshots.
+- Upwork: a specialized profile ("TikTok Shop and DTC short-form ad creative: hooks, demos, testing"), the Availability Badge on, and 3–5 proposals per day on TikTok Shop specialist, video editor and creative-strategy posts. Skip $50 UGC posts unless they lead to retainers. Fiverr: 2–3 gigs at $150+ (e.g., "5 TikTok Shop product videos with 3 hooks each").
+- Get a free EIN, open a free business checking account, set up Stripe, and draft the service agreement and pilot one-pager.
+- Target: first $300–$1,000 by day 14–21.
 
-**Days 15–45: first retainers and proof**
-- Convert gig clients and warm leads into a 3-month retainer: e.g., "8–12 short-form videos + posting + monthly report" at $750–$1,200/mo (beginner pricing, with a 3-month minimum and billing in advance), signed under a written service agreement.
-- Outreach cadence: about 20 CAN-SPAM-compliant cold emails/day, 10–20 manual calls/day (no AI-voice outbound), and 5 in-person local visits/week. Offer a free 5-minute "content and missed-call audit" video as the hook.
-- Post daily on TikTok/Reels/YouTube Shorts documenting client work and results (with client permission and FTC-compliant disclosures). This doubles as proof and as an inbound lead channel.
-- Target: 2–3 retainer clients ($1.5k–$3k/mo) plus gig income.
+**Days 15–45: pilots**
+- Build a lead list of 200–300 TikTok Shop and Shopify brands at about $10k–$200k/mo: use the TikTok Shop product and affiliate marketplace, creator-tool leaderboards, and brands running Spark Ads. Prioritize brands that appear to do $30k+/mo.
+- Outreach: about 20–30 personalized, CAN-SPAM-compliant emails or DMs per day, each with a free 30–60 second "hook teardown" video of the brand's current content. Follow up twice.
+- Sell the pilot: $1k–$2k for 8–12 videos (founder-produced), paid upfront, with a 2-week turnaround and a results readout.
+- Keep posting daily on the founder's TikTok (behind-the-scenes, teardowns, results with client permission and proper disclosures) for inbound leads.
+- Target: 2–3 pilots sold, $2k–$5k collected.
 
-**Days 46–90: upsells, systems and price increases**
-- Pitch automation add-ons to existing clients: missed-call text-back plus lead follow-up ($300–$750 setup + $97–$197/mo), review requests ($97–$197/mo), and a chatbot or AI receptionist for phone-heavy clients.
-- Upgrade tools from revenue only: GHL Starter ($97) at the first automation client, a scheduling tool and editing software as needed. Form an LLC once revenue is steady.
-- Write SOPs and editing templates. Test one subcontract editor on a single client to free founder time for sales.
-- Raise new-client pricing to $1,200–$2,000/mo after 3 case studies.
-- Consider a small paid test ($300–$500 of local Meta ads to a free-audit landing page) only after organic outreach has proven the offer converts.
-- Target at day 90: $4k–$6k/mo run-rate (about 4–6 retainers plus add-ons). The $8.3k/mo ($100k) pace is a 6–12 month goal at about 1.5–2 net new clients per month.
+**Days 46–90: convert to retainers and add upsells**
+- Convert pilots with good results into $2k–$4k/mo retainers (3-month minimum). Where the brand does $50k+/mo, add a 3–8% performance kicker with tightly defined attribution.
+- Add one upsell per client: a weekly reporting dashboard (n8n plus Sheets/Looker Studio) first, then creator/affiliate outreach automation. Templatize both.
+- Hire or test one subcontract editor once production exceeds about 40 videos/mo. Form an LLC once revenue is steady.
+- Consider paid tools only when revenue covers them (e.g., AfterShip or Hubfluence for creator outreach, $49–$149/mo).
+- Target at day 90: 2–3 retainers plus 1 pilot/mo, roughly $5k–$9k/mo. The $8.5k/mo goal is plausible within 3–6 months if 2+ retainers stick.
 
 **Decision checkpoints**
-- Day 30: 0 paid jobs after 300+ outreach touches means changing the niche or offer, not buying a course or tools.
-- Day 60: if clients see no measurable outcome (views, leads, bookings), shift the deliverable mix (more hooks and testing, fewer posts) before scaling.
-- Day 90: with 5+ retainers and under 10% monthly churn, invest in a subcontract editor or VA, then in paid acquisition tests.
+- Day 30: 0 pilots after 300+ personalized touches means changing the category, offer or proof assets. Don't buy a course or tools.
+- Day 60: if pilots don't produce measurable signals (view-through, CTR, affiliate GMV), fix the testing process before scaling volume.
+- Day 90: with 3+ retainers and under 10% monthly churn, invest in an editor, a creator coordinator and small paid outreach tests.
 
 ### Gaps
-- None of the timing or revenue targets rest on sourced benchmarks. No 2026 data was found on cold-email or cold-call conversion rates for SMMA services to local businesses.
+- No sourced benchmarks for cold-outreach conversion to e-commerce brands, pilot-to-retainer conversion, or time to first dollar. All targets are judgment.
+- TikTok Shop affiliate eligibility requirements for creators (follower minimums, region) were not researched in this session.
