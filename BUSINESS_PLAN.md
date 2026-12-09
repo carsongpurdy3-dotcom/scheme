@@ -39,9 +39,21 @@ updates the "Decisions log" when a decision is made.
 ## Chosen path
 **Social media marketing agency (SMMA).** The founder sells, makes short-form
 content and uses AI tools, so this business matches their skills.
-- Core service: short-form content and social media management for small businesses.
-  Add-ons may include UGC, paid ads and AI automations (lead follow-up, chatbots).
-- Still to decide: niche, offer and price, outreach channel, agency name.
+- **Clients: e-commerce brands, especially TikTok Shop sellers** doing about
+  $10k–$200k/month in sales, and Shopify DTC brands that need fresh ad creatives.
+  Avoid dropshippers and small Etsy/print-on-demand shops: their margins are too
+  thin for retainers.
+- **Core service:** short-form video for TikTok and Reels (UGC-style videos,
+  product demos, hook testing) plus TikTok Shop content strategy. Add-ons may include
+  creator/affiliate management, paid ad creatives and AI automations.
+- **Working offer ladder** (from research, to be validated):
+  1. Paid pilot: $1k–$2k for 8–12 videos.
+  2. Monthly retainer: $2k–$4k.
+  3. Hybrid deal: retainer plus 3–8% of sales the agency can be credited with.
+  3–4 clients reach the $8.5k/month goal.
+- **Positioning:** AI can make cheap videos, so sell strategy, testing and results,
+  not just video volume.
+- Still to decide: product categories to focus on, final pricing, agency name, lead tools.
 
 ## Status
 - Phase: **Launch prep for SMMA** (Dec 2026). Research is wrapping up, with SMMA as the focus.
@@ -54,3 +66,5 @@ content and uses AI tools, so this business matches their skills.
   research areas are kept only where they support the agency: UGC and video services,
   AI automation upsells, personal-brand content for lead generation, and freelance
   platforms as a source of early clients.
+- 2026-12-09: **Client niche chosen: e-commerce and TikTok Shop brands** (not local
+  businesses).
