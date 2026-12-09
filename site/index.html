@@ -3,92 +3,297 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>[Agency Name] · Short-form video for brands, local businesses and creators</title>
-<meta name="description" content="Short-form video that gets results for online brands, local businesses and creators.">
+<title>Half Second Studio</title>
+<meta name="claude:search" content="Website for a short-form video studio in Alabama that films, edits and tests TikTok, Reels and Shorts for online brands, local businesses and creators. Bold black and white design with red accents and illustrated phone screens showing sample hooks, plus services, pricing, process, FAQ and a contact form. Like an agency or video production landing page.">
+<meta name="description" content="Short-form video for online brands, local businesses in Tuscaloosa and Birmingham, and creators. Filmed, edited and tested for results.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#111; --muted:#5b5b66; --bg:#fafaf7; --card:#fff; --accent:#ff3b5c; --line:#e7e7e2; }
-  * { box-sizing:border-box; }
-  body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
-  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
-  header { padding:20px 0; display:flex; justify-content:space-between; align-items:center; }
-  .logo { font-weight:800; letter-spacing:-.02em; font-size:20px; }
-  .btn { display:inline-block; background:var(--accent); color:#fff; padding:14px 22px; border-radius:10px; font-weight:700; text-decoration:none; }
-  .btn.ghost { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
-  .hero { padding:72px 0 56px; }
-  h1 { font-size:clamp(34px,6vw,58px); line-height:1.05; letter-spacing:-.03em; margin:0 0 18px; max-width:820px; }
-  .lead { font-size:20px; color:var(--muted); max-width:640px; margin:0 0 30px; }
-  section { padding:56px 0; border-top:1px solid var(--line); }
-  h2 { font-size:30px; letter-spacing:-.02em; margin:0 0 24px; }
-  .grid { display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:24px; }
-  .card h3 { margin:0 0 8px; font-size:19px; }
-  .card p { margin:0; color:var(--muted); }
-  .price { font-size:34px; font-weight:800; margin:6px 0 10px; }
-  .work { display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); }
-  .video { aspect-ratio:9/16; background:#e9e9e4; border-radius:14px; display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:14px; text-align:center; padding:12px; }
-  ol.steps { padding-left:20px; } ol.steps li { margin-bottom:10px; }
-  .cta { text-align:center; padding:72px 0; }
-  footer { padding:28px 0; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+/* VOICE occasion: a confident studio poster, energetic but precise
+   IDEA a vertical video feed: phone screens with hook captions, progress bars and a clapper stripe from the edit bay
+   PICTURE three illustrated phone screens (a skincare product, a barber chair, a podcast mic), each with a live hook caption
+   COLOUR slate black and white fields, take-red accent, cobalt and ochre for the local and creator segments
+   TYPE Archivo 900 display + Inter text
+   LAYOUT laptop: headline and offer left over the phone trio right on a black band; phone: headline, phones, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#eeeeee);--mute:light-dark(#555555,#a8a8a8);--line:light-dark(#e3e3e3,#2b2b2b);--panel:light-dark(#f4f4f2,#1a1a1a);--slate:#121212;--red:#e0352b;--blue:#2456d6;--ochre:#c98300}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:900}
+h3{font-size:22px;font-weight:800}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.dark{background:var(--slate);color:#f2f2f2}
+.clap{height:12px;background:repeating-linear-gradient(-45deg,#f2f2f2 0 16px,#121212 16px 32px)}
+header{position:sticky;top:0;z-index:5;background:var(--slate);color:#f2f2f2;border-bottom:1px solid #2a2a2a}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:12px max(5vw,16px);max-width:1340px;margin:0 auto}
+.logo{font:900 22px Archivo,sans-serif;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--red);display:inline-block}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+.links a{text-decoration:none;font-size:15px;font-weight:500;color:#d6d6d6;padding:8px 0}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--red);cursor:pointer;font-size:16px}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+.btn.sm{min-height:44px;padding:8px 16px}
+a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.2vw,76px);font-weight:900;line-height:1}
+.hero p{font-size:clamp(18px,1.6vw,21px);color:#cfcfcf;margin:22px 0 30px;max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.where{margin-top:26px;font-size:15px;color:#bdbdbd}
+.phones{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,20px);align-items:end}
+.ph{aspect-ratio:9/18.5;border-radius:26px;background:#2a2a2a;padding:7px;box-shadow:0 18px 40px rgb(0 0 0/.45)}
+.ph:nth-child(2){transform:translateY(-28px)}
+.ph svg{display:block;width:100%;height:100%;border-radius:20px}
+.ph text{font-family:Archivo,sans-serif;font-weight:800}
+@media(prefers-reduced-motion:no-preference){.prog{animation:fill 6s linear infinite}}
+@keyframes fill{from{width:0}to{width:142px}}
+.segs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.seg{border-top:6px solid var(--c);background:var(--panel);border-radius:0 0 14px 14px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.seg .from{font:800 30px Archivo,sans-serif;white-space:nowrap}
+.seg .from span{font:500 15px Inter,sans-serif;color:var(--mute)}
+.seg ul{margin:0;padding-left:20px;color:var(--mute)}
+.seg li{margin:4px 0}
+.seg .btn{margin-top:auto;align-self:flex-start}
+.lead{font-size:19px;color:var(--mute);max-width:44em;margin-top:14px}
+.what{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px}
+.feat div{border-top:2px solid var(--ink);padding-top:14px}
+.feat p{color:var(--mute);margin-top:8px;font-size:16px}
+.tests{margin-top:26px;background:var(--panel);border-radius:14px;padding:20px}
+.trow{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:12px;align-items:center;margin:10px 0;font-size:15px}
+.trow b{font-weight:600}
+.tbar{height:28px;background:var(--line);border-radius:6px;overflow:hidden}
+.tbar i{display:block;height:100%;background:var(--ink);border-radius:6px}
+.tbar i.win{background:var(--red)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px;counter-reset:s}
+.st{position:relative;padding-top:58px}
+.st::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font:800 20px/44px Archivo,sans-serif;text-align:center}
+.st p{color:#c9c9c9;margin-top:8px;font-size:16px}
+.price{overflow-x:auto;margin-top:30px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.n{white-space:nowrap;font-weight:700}
+tr.h td{border-bottom:2px solid var(--ink);padding-top:26px;font:800 20px Archivo,sans-serif}
+.small{font-size:14px;color:var(--mute);margin-top:14px}
+.local{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.map{background:var(--blue);border-radius:16px;aspect-ratio:4/3;position:relative;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map text{font:700 16px Inter,sans-serif;fill:#fff}
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:18px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font:800 24px/1 Archivo,sans-serif;color:var(--red)}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--mute);padding-bottom:16px;max-width:52em}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600;color:#cfcfcf}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid #3a3a3a;background:#1c1c1c;color:#f2f2f2;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.out{display:none;background:#1c1c1c;border:1px solid #3a3a3a;border-radius:10px;padding:14px;font-size:15px;color:#e6e6e6}
+.out.on{display:block}
+footer{background:#0a0a0a;color:#a8a8a8;font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+@media(max-width:900px){.hero,.what,.local,.contact{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.segs{grid-template-columns:1fr}}
+@media(max-width:600px){.links a:not(.btn){display:none}.feat,.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.ph:nth-child(2){transform:translateY(-14px)}.trow{grid-template-columns:1fr}table{font-size:14px}th,td{padding:10px 6px}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="logo">[Agency Name]</div>
-    <a class="btn ghost" href="[BOOKING_LINK]">Book a call</a>
-  </header>
-
-  <div class="hero">
-    <h1>Short-form video that gets you customers.</h1>
-    <p class="lead">We plan, film, edit and test short-form video for online brands, local businesses and creators. You get a steady stream of content and clear answers about what works.</p>
-    <a class="btn" href="[BOOKING_LINK]">Get a free sample video</a>
+<header>
+  <div class="nav">
+    <a class="logo" href="#top"><i aria-hidden="true"></i>Half Second Studio</a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+      <a class="btn sm" href="#contact">Get a free sample</a>
+    </nav>
   </div>
+</header>
 
-  <section>
-    <h2>Recent work</h2>
-    <div class="work">
-      <div class="video">Replace with spec video 1 (embed or link)</div>
-      <div class="video">Replace with spec video 2</div>
-      <div class="video">Replace with spec video 3</div>
-      <div class="video">Replace with spec video 4</div>
+<main id="top">
+<section class="dark">
+  <div class="band in hero">
+    <div>
+      <h1>Short-form video that brings you customers.</h1>
+      <p>We plan, film, edit and test TikToks, Reels and Shorts for online brands, local businesses and creators. You get a steady stream of video, and clear answers on which hooks actually work.</p>
+      <div class="ctas"><a class="btn" href="#contact">Get a free sample video</a><a class="btn alt" href="#pricing">See pricing</a></div>
+      <p class="where">Filming on location in Tuscaloosa and Birmingham. Editing for brands and creators anywhere in the US.</p>
     </div>
-  </section>
-
-  <section>
-    <h2>Who we work with</h2>
-    <div class="grid">
-      <div class="card"><h3>Online brands</h3><p>UGC-style product videos and hook testing for TikTok Shop and Shopify brands.</p><div class="price" style="font-size:22px">From $1,500 pilot</div></div>
-      <div class="card"><h3>Local businesses</h3><p>We film on-site and post for you, so your feed brings in calls, bookings and visits.</p><div class="price" style="font-size:22px">From $500/mo</div></div>
-      <div class="card"><h3>Creators</h3><p>Clips from your long videos and podcasts, with hooks, captions and your style. You keep creating; we keep you posting.</p><div class="price" style="font-size:22px">From $600/mo</div></div>
+    <div class="phones" aria-label="Examples of short-form video hooks">
+      <div class="ph"><svg viewBox="0 0 180 370" role="img" aria-label="Skincare product video with the hook: I stopped buying 5 serums for this one">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d9cf"/><stop offset="1" stop-color="#e9a996"/></linearGradient><linearGradient id="gb" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e7e2dc"/></linearGradient></defs>
+        <rect width="180" height="370" fill="url(#g1)"/><ellipse cx="90" cy="300" rx="62" ry="12" fill="#c9806d" opacity=".5"/>
+        <rect x="64" y="140" width="52" height="158" rx="12" fill="url(#gb)"/><rect x="64" y="140" width="14" height="158" rx="7" fill="#fff" opacity=".9"/><rect x="74" y="104" width="32" height="40" rx="5" fill="#1d1d1d"/><rect x="72" y="200" width="36" height="46" rx="4" fill="#e0352b"/><rect x="80" y="214" width="20" height="4" fill="#fff"/><rect x="80" y="224" width="14" height="4" fill="#fff"/>
+        <rect x="12" y="34" width="156" height="58" rx="8" fill="#fff"/><text x="90" y="58" text-anchor="middle" font-size="14" fill="#111">I stopped buying</text><text x="90" y="78" text-anchor="middle" font-size="14" fill="#111">5 serums for this one</text>
+        <rect x="19" y="346" width="142" height="4" rx="2" fill="#fff" opacity=".45"/><rect class="prog" x="19" y="346" width="96" height="4" rx="2" fill="#fff"/>
+      </svg></div>
+      <div class="ph"><svg viewBox="0 0 180 370" role="img" aria-label="Barbershop video with the hook: Tuscaloosa, this fade took 22 minutes">
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3e7a"/><stop offset="1" stop-color="#16214a"/></linearGradient></defs>
+        <rect width="180" height="370" fill="url(#g2)"/><rect x="0" y="250" width="180" height="120" fill="#101833"/>
+        <rect x="128" y="96" width="14" height="96" rx="7" fill="#fff"/><path d="M128 110l14-8M128 128l14-8M128 146l14-8M128 164l14-8M128 182l14-8" stroke="#e0352b" stroke-width="5"/>
+        <rect x="40" y="196" width="80" height="56" rx="10" fill="#e0352b"/><rect x="52" y="250" width="56" height="10" fill="#0b0b0b"/><rect x="76" y="258" width="8" height="40" fill="#bdbdbd"/><ellipse cx="80" cy="300" rx="34" ry="7" fill="#bdbdbd"/>
+        <circle cx="80" cy="158" r="26" fill="#8a5a3c"/><path d="M54 152a26 26 0 0 1 52 0c-6-10-14-14-26-14s-20 4-26 14z" fill="#1a1a1a"/><path d="M56 186h48l8 22H48z" fill="#f2f2f2"/>
+        <rect x="12" y="34" width="156" height="58" rx="8" fill="#fff"/><text x="90" y="58" text-anchor="middle" font-size="14" fill="#111">Tuscaloosa, this fade</text><text x="90" y="78" text-anchor="middle" font-size="14" fill="#111">took 22 minutes</text>
+        <rect x="19" y="346" width="142" height="4" rx="2" fill="#fff" opacity=".45"/><rect class="prog" x="19" y="346" width="58" height="4" rx="2" fill="#fff" style="animation-delay:-2s"/>
+      </svg></div>
+      <div class="ph"><svg viewBox="0 0 180 370" role="img" aria-label="Podcast clip with the hook: The one question that doubled my bookings">
+        <defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b43c"/><stop offset="1" stop-color="#c98300"/></linearGradient></defs>
+        <rect width="180" height="370" fill="url(#g3)"/><circle cx="90" cy="210" r="70" fill="#fff" opacity=".18"/>
+        <rect x="70" y="140" width="40" height="78" rx="20" fill="#1d1d1d"/><path d="M78 152h24M78 164h24M78 176h24M78 188h24" stroke="#4a4a4a" stroke-width="3"/><path d="M58 196a32 32 0 0 0 64 0" stroke="#1d1d1d" stroke-width="7" fill="none"/><rect x="86" y="226" width="8" height="40" fill="#1d1d1d"/><rect x="62" y="264" width="56" height="10" rx="5" fill="#1d1d1d"/>
+        <rect x="12" y="34" width="156" height="58" rx="8" fill="#fff"/><text x="90" y="58" text-anchor="middle" font-size="14" fill="#111">The one question that</text><text x="90" y="78" text-anchor="middle" font-size="14" fill="#111">doubled my bookings</text>
+        <rect x="19" y="346" width="142" height="4" rx="2" fill="#fff" opacity=".45"/><rect class="prog" x="19" y="346" width="120" height="4" rx="2" fill="#fff" style="animation-delay:-4s"/>
+      </svg></div>
     </div>
-  </section>
+  </div>
+  <div class="clap" aria-hidden="true"></div>
+</section>
 
-  <section>
-    <h2>What we do</h2>
-    <div class="grid">
-      <div class="card"><h3>Film and edit</h3><p>Product demos, on-site shoots and clips from long-form, made the way people actually watch.</p></div>
-      <div class="card"><h3>Hook testing</h3><p>Multiple openings for every product, so you find out what stops the scroll and what sells.</p></div>
-      <div class="card"><h3>Strategy and reporting</h3><p>Every batch comes with what we learned and what to test next. No guesswork.</p></div>
+<section class="band" id="services">
+  <div class="in">
+    <h2>One studio, three kinds of clients</h2>
+    <p class="lead">Everyone needs the same thing: short videos that stop the scroll and lead to a sale, a booking or a follow. We build them around what your customers actually watch.</p>
+    <div class="segs">
+      <article class="seg" style="--c:var(--red)"><h3>Online brands</h3><p>UGC-style product videos, demos and hook tests for TikTok Shop and Shopify brands.</p><ul><li>Product demos and before/afters</li><li>3+ hooks tested per product</li><li>Ready for organic posts or ads</li></ul><div class="from">$1,500 <span>30-day pilot</span></div><a class="btn" href="#contact">Get a sample video</a></article>
+      <article class="seg" style="--c:var(--blue)"><h3>Local businesses</h3><p>We come to you, film in one visit and post for you, so your feed brings in calls, bookings and walk-ins.</p><ul><li>On-site shoots in Tuscaloosa and Birmingham</li><li>Captions and posting handled</li><li>Monthly report on what worked</li></ul><div class="from">$500 <span>starter month</span></div><a class="btn" href="#contact">Get a free clip</a></article>
+      <article class="seg" style="--c:var(--ochre)"><h3>Creators</h3><p>We turn your long videos and podcasts into clips with strong hooks, captions and your style.</p><ul><li>Clips cut from your best moments</li><li>Hooks, captions and thumbnails</li><li>Posting across platforms</li></ul><div class="from">$600 <span>per month</span></div><a class="btn" href="#contact">Get a free clip</a></article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section>
+<section class="band" style="background:var(--panel)">
+  <div class="in what">
+    <div>
+      <h2>We don't just make videos. We find the ones that work.</h2>
+      <p class="lead">AI tools can make a hundred cheap videos. What moves the needle is knowing which hook, opener and offer your buyers respond to, then making more of that.</p>
+      <div class="tests" aria-label="Example of a hook test">
+        <b>How a hook test reads</b>
+        <div class="trow"><b>Hook A: the problem</b><div class="tbar"><i style="width:38%"></i></div></div>
+        <div class="trow"><b>Hook B: the result</b><div class="tbar"><i class="win" style="width:84%"></i></div></div>
+        <div class="trow"><b>Hook C: the question</b><div class="tbar"><i style="width:55%"></i></div></div>
+        <p class="small">Illustration of the method: average watch time for three openings of the same video. Your report uses your real numbers.</p>
+      </div>
+    </div>
+    <div class="feat">
+      <div><h3>Strategy first</h3><p>We start from your buyer and your best selling point, not a trend for its own sake.</p></div>
+      <div><h3>Filmed for the feed</h3><p>Phone-native, vertical, fast. Made the way people actually watch, not like a TV ad.</p></div>
+      <div><h3>Tested on purpose</h3><p>Each batch changes one thing at a time: the hook, the opener or the call to action.</p></div>
+      <div><h3>Clear reporting</h3><p>Views, watch time and the outcome you care about: sales, bookings or followers.</p></div>
+      <div><h3>Honest claims</h3><p>Only claims you can back up, with proper ad disclosure. No fake reviews, ever.</p></div>
+      <div><h3>Fast turnaround</h3><p>First videos within 7 days of the shoot or of receiving your products.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="how">
+  <div class="band in">
     <h2>How it works</h2>
-    <ol class="steps">
-      <li><strong>Free sample.</strong> We make one video for you (a product video, an on-site clip or a clip from your content) so you see the quality first.</li>
-      <li><strong>Starter month.</strong> A short, paid first month to prove it works.</li>
-      <li><strong>Scale what works.</strong> A monthly plan built around your winning videos.</li>
-    </ol>
-  </section>
-
-  <div class="cta">
-    <h2>Want to see what we'd make for you?</h2>
-    <p class="lead" style="margin:0 auto 26px">Send us your product, business or channel and we'll make a free sample video.</p>
-    <a class="btn" href="[BOOKING_LINK]">Get my free sample</a>
+    <div class="steps">
+      <div class="st"><h3>Free sample</h3><p>We make one video for your product, business or channel, so you see the quality before paying anything.</p></div>
+      <div class="st"><h3>Short call</h3><p>15 minutes on your goals, your customers and what's worked so far.</p></div>
+      <div class="st"><h3>Starter month</h3><p>A paid first month with a clear number of videos and tests. Paid up front, no long contract.</p></div>
+      <div class="st"><h3>Scale what works</h3><p>A monthly plan built around the videos that performed, with a report every month.</p></div>
+    </div>
   </div>
-</div>
-<footer>
-  <div class="wrap">© [Year] [Agency Name] · [Business email] · [Mailing address]</div>
-</footer>
+</section>
+
+<section class="band" id="pricing">
+  <div class="in">
+    <h2>Simple pricing</h2>
+    <p class="lead">Start small, see results, then decide. Monthly plans begin with a 3-month first term, then go month to month.</p>
+    <div class="price"><table>
+      <thead><tr><th>Plan</th><th>What you get</th><th>Price</th></tr></thead>
+      <tbody>
+        <tr class="h"><td colspan="3" style="color:var(--red)">Online brands</td></tr>
+        <tr><td>Pilot</td><td>10 videos in 30 days, 2–3 products, hook testing, results summary</td><td class="n">$1,500</td></tr>
+        <tr><td>Growth</td><td>16 videos a month, ongoing testing, monthly report</td><td class="n">$2,500/mo</td></tr>
+        <tr><td>Scale</td><td>24–30 videos a month, weekly tests, creator outreach support</td><td class="n">$4,000/mo</td></tr>
+        <tr class="h"><td colspan="3" style="color:var(--blue)">Local businesses</td></tr>
+        <tr><td>Starter month</td><td>8 videos from one on-site shoot, captions, posting</td><td class="n">$500</td></tr>
+        <tr><td>Local Growth</td><td>12 videos, 2 shoot days, posting on 2 platforms, monthly report</td><td class="n">$1,000/mo</td></tr>
+        <tr><td>Local Pro</td><td>16–20 videos, 3 platforms, review requests and lead follow-up</td><td class="n">$1,500/mo</td></tr>
+        <tr class="h"><td colspan="3" style="color:var(--ochre)">Creators</td></tr>
+        <tr><td>Single clips</td><td>Clip with hook, captions and your style</td><td class="n">$50–$150</td></tr>
+        <tr><td>Clip package</td><td>12 clips a month from your long-form content</td><td class="n">$600/mo</td></tr>
+        <tr><td>Creator Growth</td><td>20–30 clips, thumbnails, posting, analytics, media-kit help</td><td class="n">$1,200–$2,000/mo</td></tr>
+      </tbody></table></div>
+    <p class="small">Paid ad usage rights for brand videos: +25–50%. Extra videos: $100–$150 each.</p>
+  </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+  <div class="in local">
+    <div>
+      <h2>Local to Tuscaloosa and Birmingham</h2>
+      <p class="lead">We film on location across West and Central Alabama: Tuscaloosa, Northport, Birmingham, Hoover, Homewood, Vestavia Hills and nearby. Game-day specials, new menu items, a fresh fade or a finished remodel: we catch it while it's happening and get it posted.</p>
+      <div class="ctas" style="margin-top:24px"><a class="btn" href="#contact">Book a free on-site clip</a></div>
+    </div>
+    <div class="map"><svg viewBox="0 0 400 300" role="img" aria-label="Simplified map of the service area along I-20/59 from Tuscaloosa to Birmingham">
+      <rect width="400" height="300" fill="#2456d6"/><path d="M0 230 C90 210 150 200 210 170 S330 90 400 70" stroke="#1b44a8" stroke-width="40" fill="none"/>
+      <path d="M40 222 C110 206 160 196 215 166 S320 98 360 84" stroke="#fff" stroke-width="5" stroke-dasharray="14 10" fill="none"/>
+      <circle cx="80" cy="214" r="34" fill="#fff" opacity=".18"/><circle cx="80" cy="214" r="11" fill="#e0352b" stroke="#fff" stroke-width="4"/>
+      <circle cx="330" cy="92" r="46" fill="#fff" opacity=".18"/><circle cx="330" cy="92" r="11" fill="#e0352b" stroke="#fff" stroke-width="4"/>
+      <text x="62" y="262">Tuscaloosa</text><text x="268" y="150">Birmingham</text><text x="170" y="218" font-size="13" opacity=".85">I-20/59, about an hour</text>
+    </svg></div>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="in" style="max-width:900px">
+    <h2>Questions</h2>
+    <div style="margin-top:22px">
+      <details><summary>Do you guarantee sales or views?</summary><p>No honest studio can. What we guarantee is the work: the number of videos agreed, real tests on hooks and openers, and a clear report on what performed so we can make more of it.</p></details>
+      <details><summary>Is the sample really free?</summary><p>Yes. One short video for your product, business or channel, with no obligation. If you like it, post it.</p></details>
+      <details><summary>Do you need to be on site?</summary><p>For local businesses in Tuscaloosa and Birmingham, yes, usually one visit a month. Brands ship us products, and creators share their long-form files, so those work anywhere in the US.</p></details>
+      <details><summary>Who owns the videos?</summary><p>Once paid, you can use them on your own organic channels. Using brand videos in paid ads is an add-on, since it carries usage rights.</p></details>
+      <details><summary>Is there a long contract?</summary><p>No. Starter offers are a single paid month. Monthly plans have a 3-month first term, then continue month to month with 30 days' notice.</p></details>
+      <details><summary>Do you use AI?</summary><p>For research, scripting and speeding up edits, yes. Faces, voices and products on camera are real unless you ask otherwise, and anything AI-generated follows platform labeling rules.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="contact">
+  <div class="band in contact">
+    <div>
+      <h2>Get your free sample</h2>
+      <p class="lead" style="color:#cfcfcf">Tell us what you sell, where you are or what channel you run. We'll reply within one business day with an idea for your free video.</p>
+      <p class="where" style="font-size:17px">Email: <b>hello@halfsecondstudio.com</b></p>
+    </div>
+    <form id="cf" novalidate>
+      <div class="two"><label>Your name<input id="c-name" autocomplete="name" required></label><label>Business or channel<input id="c-biz" autocomplete="organization" required></label></div>
+      <div class="two"><label>I am a<select id="c-type"><option>Online brand</option><option>Local business</option><option>Creator</option></select></label><label>City (local businesses)<input id="c-city" placeholder="Tuscaloosa"></label></div>
+      <label>Link to your shop, website or channel<input id="c-link" inputmode="url"></label>
+      <label>Anything we should know<textarea id="c-msg"></textarea></label>
+      <button class="btn" type="submit">Write my email</button>
+      <div class="out" id="c-out" role="status"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="band in" style="padding-block:28px"><span>© <span id="yr"></span> Half Second Studio. Short-form video studio, Alabama.</span><span>hello@halfsecondstudio.com</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+$('#yr').textContent=new Date().getFullYear();
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('#cf').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>$('#'+id).value.trim();
+ const out=$('#c-out');
+ if(!v('c-name')||!v('c-biz')){out.className='out on';out.textContent='Please add your name and your business or channel.';return}
+ const body=`Name: ${v('c-name')}\nBusiness/channel: ${v('c-biz')}\nType: ${v('c-type')}\nCity: ${v('c-city')}\nLink: ${v('c-link')}\n\n${v('c-msg')}`;
+ const href='mailto:hello@halfsecondstudio.com?subject='+encodeURIComponent('Free sample request: '+v('c-biz'))+'&body='+encodeURIComponent(body);
+ out.className='out on';
+ out.innerHTML=`<p>Your email is ready. <a href="${esc(href)}" style="color:#fff;font-weight:700">Open it in your email app</a>, or send the text below to <b>hello@halfsecondstudio.com</b>.</p><pre style="white-space:pre-wrap;margin:10px 0 0;font:14px Inter,sans-serif;color:#cfcfcf">${esc(body)}</pre>`;
+});
+}
+</script>
 </body>
 </html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agency HQ</title>
+<meta name="claude:search" content="A sales pipeline board and planner for a short-form video agency. Track leads for online brands, local businesses and creators through columns from new to retainer, see signed monthly revenue against a goal meter, model the client mix, work a launch checklist and draft outreach with Claude. Black slate-style header with a segmented revenue bar over a white kanban board, like a lightweight CRM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool for a one-person video studio: dense, exact, quick to scan
+   IDEA a film production slate and call sheet: black slate band, striped clapper edge, ruled board below
+   PICTURE the revenue meter: one long bar to the $10k goal built from each signed client's block, coloured by segment
+   COLOUR white ground, slate black band, take-red for brands, cobalt for local, ochre for creators
+   TYPE Archivo 800 display + Inter text
+   LAYOUT laptop: slate band (title, tabs, meter, figures) over a 6-column board; phone: stacked band, board scrolls sideways one column at a time */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#ededed);--mute:light-dark(#5d5d5d,#a3a3a3);--line:light-dark(#e2e2e2,#2c2c2c);--panel:light-dark(#f6f6f4,#1b1b1b);--slate:#141414;--slink:#f2f2f2;--c-brand:#e0352b;--c-local:#2456d6;--c-creator:#c98300}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+.slate{background:var(--slate);color:var(--slink);position:relative}
+.clap{height:14px;background:repeating-linear-gradient(-45deg,#f2f2f2 0 18px,#141414 18px 36px)}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.top h1{font-size:clamp(32px,5vw,46px);font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:var(--slink);text-decoration:none;padding:10px 14px;border-radius:8px;border:1px solid #3a3a3a;font-weight:600;font-size:15px}
+nav a[aria-current=page]{background:#f2f2f2;color:#111;border-color:#f2f2f2}
+nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--c-brand);outline-offset:2px}
+.meter{margin-top:26px}
+.mhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.big{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(40px,7vw,64px);line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.mhead span{color:#bdbdbd}
+.bar{position:relative;height:44px;margin-top:14px;background:#262626;border-radius:6px;display:flex;overflow:hidden}
+.bar i{display:block;height:100%;border-right:2px solid var(--slate)}
+.bar .goal{position:absolute;right:0;top:0;bottom:0;border-left:2px dashed #8a8a8a}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:14px;color:#cfcfcf}
+.legend b{color:#fff;font-weight:600}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:1px;margin-top:22px;background:#333;border:1px solid #333}
+.figs div{background:var(--slate);padding:12px 14px}
+.figs b{display:block;font:800 28px/1.1 Archivo,sans-serif;white-space:nowrap}
+.figs span{font-size:13px;color:#bdbdbd}
+.sync{font-size:13px;color:#bdbdbd;margin-top:12px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.chip{border:1px solid var(--line);background:var(--bg);padding:9px 14px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;min-height:44px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools select,.tools input{min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px 10px;font-size:16px}
+.tools input{flex:1 1 180px}
+.btn{min-height:44px;padding:10px 16px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.red{background:transparent;color:var(--c-brand);border-color:var(--c-brand)}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.col{scroll-snap-align:start;background:var(--panel);border-radius:10px;padding:10px;min-height:260px}
+.col h3{font-size:17px;display:flex;justify-content:space-between;padding:4px 4px 10px;border-bottom:2px solid var(--ink);margin-bottom:10px}
+.col h3 span{font-family:Inter,sans-serif;font-weight:500;color:var(--mute);font-size:14px;white-space:nowrap}
+.card{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+.card:hover{border-color:var(--ink)}
+.card b{display:block;font-size:16px;margin-top:4px}
+.card .meta{display:block;font-size:13px;color:var(--mute)}
+.card .obs{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;margin-top:6px}
+.card .next{display:block;font-size:13px;margin-top:6px;font-weight:600}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:4px;color:#fff}
+.t-brand{background:var(--c-brand)}.t-local{background:var(--c-local)}.t-creator{background:var(--c-creator)}
+.empty{color:var(--mute);font-size:14px;padding:8px 4px}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+.closed{margin-top:14px;font-size:14px;color:var(--mute)}
+dialog{border:0;border-radius:12px;padding:0;width:min(680px,94vw);max-height:92vh;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgb(0 0 0/.55)}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px;background:var(--slate);color:var(--slink)}
+.dh h2{font-size:24px}
+.dbody{padding:16px 20px;overflow:auto;max-height:calc(92vh - 70px)}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--mute)}
+.form .w{grid-column:1/-1}
+.form input,.form select,.form textarea{font-size:16px;font-weight:400;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;background:var(--bg);min-height:44px}
+.form textarea{min-height:76px;resize:vertical}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ai{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.ai textarea{width:100%;min-height:170px;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--panel);font-size:15px}
+.links a{color:var(--c-local);margin-right:12px;overflow-wrap:anywhere}
+.plan{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.step{display:flex;align-items:center;border:1px solid var(--line);border-radius:8px}
+.step button{width:44px;height:44px;border:0;background:none;font-size:20px;cursor:pointer}
+.step output{width:2.2em;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.price{display:flex;align-items:center;gap:4px}
+.price input{width:6.5em;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);font-size:16px;text-align:right}
+.result{background:var(--panel);border-radius:12px;padding:20px}
+.result .bar{background:var(--line)}
+.result .bar .goal{border-color:var(--ink)}
+.funnel{margin-top:20px}
+.funnel .prow{grid-template-columns:minmax(0,1fr) auto}
+.say{font-size:17px;margin-top:12px}
+.phase{border-top:2px solid var(--ink);padding:14px 0 8px}
+.phase h3{font-size:20px;display:flex;justify-content:space-between;gap:10px}
+.phase h3 span{font:500 14px Inter,sans-serif;color:var(--mute);white-space:nowrap}
+.check{display:flex;gap:12px;align-items:flex-start;padding:8px 0;cursor:pointer}
+.check input{width:22px;height:22px;margin-top:2px;accent-color:var(--c-brand);flex:none}
+.check.done span{color:var(--mute);text-decoration:line-through}
+.prog{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin:8px 0 18px}
+.prog i{display:block;height:100%;background:var(--c-brand)}
+.view[hidden]{display:none}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+@media(max-width:760px){.plan{grid-template-columns:1fr}}
+@media(max-width:600px){.form{grid-template-columns:1fr}.board{grid-auto-columns:86%}.prow{grid-template-columns:1fr auto}.prow .price{grid-column:1/-1;justify-self:start}}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="slate">
+  <div class="clap" aria-hidden="true"></div>
+  <div class="band">
+    <div class="top">
+      <h1>Agency HQ</h1>
+      <nav aria-label="Views">
+        <a href="#pipeline" data-v="pipeline">Pipeline</a>
+        <a href="#plan" data-v="plan">Revenue plan</a>
+        <a href="#launch" data-v="launch">Launch checklist</a>
+      </nav>
+    </div>
+    <div class="meter">
+      <div class="mhead"><div class="big" id="mrr">$0</div><span id="mlabel">signed per month, goal $10,000</span></div>
+      <div class="bar" id="mbar" role="img" aria-label="Signed revenue against goal"></div>
+      <div class="legend" id="mleg"></div>
+    </div>
+    <div class="figs" id="figs"></div>
+    <div class="sync" id="sync">Connecting…</div>
+  </div>
+</header>
+
+<main>
+  <section class="band view" id="v-pipeline">
+    <div class="tools">
+      <button class="chip" data-seg="all" aria-pressed="true">All</button>
+      <button class="chip" data-seg="brand" aria-pressed="false">Brands</button>
+      <button class="chip" data-seg="local" aria-pressed="false">Local</button>
+      <button class="chip" data-seg="creator" aria-pressed="false">Creators</button>
+      <select id="city" aria-label="City"><option value="">All cities</option></select>
+      <input id="q" type="search" placeholder="Search name, category, notes" aria-label="Search leads">
+      <button class="btn" id="add">Add lead</button>
+    </div>
+    <div class="board" id="board"></div>
+    <div class="closed" id="closed"></div>
+  </section>
+
+  <section class="band view" id="v-plan" hidden>
+    <div class="plan">
+      <div>
+        <h2 style="font-size:32px">Client mix to hit the goal</h2>
+        <p class="note">Set how many clients you want in each segment and what each pays per month.</p>
+        <div id="prows"></div>
+        <div class="funnel">
+          <h3 style="font-size:20px">What it takes to get there</h3>
+          <p class="note">Your own rates replace these assumptions once you have a few weeks of data.</p>
+          <div id="frows"></div>
+        </div>
+      </div>
+      <div class="result">
+        <div class="big" id="ptotal">$0</div>
+        <div id="psub" class="note" style="color:var(--ink)"></div>
+        <div class="bar" id="pbar" style="margin-top:16px"></div>
+        <div class="legend" id="pleg" style="color:var(--mute)"></div>
+        <p class="say" id="psay"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band view" id="v-launch" hidden>
+    <h2 style="font-size:32px">30-day launch</h2>
+    <div class="prog"><i id="lprog"></i></div>
+    <div id="phases"></div>
+  </section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dtitle">
+  <div class="dh"><h2 id="dtitle">Lead</h2><button class="btn ghost" id="dclose" style="color:#fff;border-color:#555">Close</button></div>
+  <div class="dbody">
+    <form class="form" id="lf">
+      <label>Segment<select id="f-segment"><option value="brand">Online brand</option><option value="local">Local business</option><option value="creator">Creator</option></select></label>
+      <label>Status<select id="f-status"></select></label>
+      <label class="w">Name<input id="f-brand" required></label>
+      <label>Category<input id="f-category"></label>
+      <label>City<input id="f-city" placeholder="Tuscaloosa, AL"></label>
+      <label>Website<input id="f-website" inputmode="url"></label>
+      <label>Size signal<input id="f-est_monthly_sales" placeholder="Reviews, followers or sales"></label>
+      <label>TikTok<input id="f-tiktok"></label>
+      <label>Instagram<input id="f-instagram"></label>
+      <label class="w">Observation (used to personalize outreach)<textarea id="f-observation"></textarea></label>
+      <label>Contact name<input id="f-contact_name"></label>
+      <label>Channel<select id="f-contact_channel"><option value="">Pick one</option><option value="walk_in">Walk-in</option><option value="ig_dm">Instagram DM</option><option value="tiktok_dm">TikTok DM</option><option value="email">Email</option><option value="linkedin">LinkedIn</option><option value="youtube_email">YouTube business email</option></select></label>
+      <label class="w">Contact detail<input id="f-contact_detail"></label>
+      <label>Deal value per month ($)<input id="f-value" type="number" min="0" step="50" inputmode="numeric"></label>
+      <label>Last touch<input id="f-last_touch" type="date"></label>
+      <label class="w">Next step<input id="f-next_step"></label>
+      <label class="w">Notes<textarea id="f-notes"></textarea></label>
+    </form>
+    <div class="links" id="dlinks"></div>
+    <div class="acts">
+      <button class="btn" id="dsave">Save</button>
+      <button class="btn ghost" id="dtouch">Contacted today</button>
+      <button class="btn red" id="ddel">Delete</button>
+    </div>
+    <div class="ai" id="aibox">
+      <h3 style="font-size:20px">Draft outreach with Claude</h3>
+      <p class="note">Uses this lead's observation and the agency's scripts. You review and send it yourself.</p>
+      <div class="acts"><button class="btn" id="aigo">Write first message and follow-up</button><button class="btn ghost" id="aicopy">Copy</button></div>
+      <textarea id="aiout" aria-label="Draft message" style="margin-top:10px" placeholder="The draft appears here."></textarea>
+    </div>
+  </div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const SEG={brand:{label:'Online brands',short:'Brand',color:'var(--c-brand)',start:1500,ret:2500},local:{label:'Local businesses',short:'Local',color:'var(--c-local)',start:500,ret:1000},creator:{label:'Creators',short:'Creator',color:'var(--c-creator)',start:600,ret:1000}};
+const COLS=[['New',['new','drafted']],['Contacted',['contacted']],['Replied',['replied']],['Call booked',['call_booked']],['Starter',['starter']],['Retainer',['retainer']]];
+const STAT={new:'New',drafted:'Drafted',contacted:'Contacted',replied:'Replied',call_booked:'Call booked',starter:'Starter (paid)',retainer:'Retainer',lost:'Lost',opted_out:'Opted out'};
+const GOAL=10000;
+const PHASES=[
+ ['Setup',['Pick the agency name and check it is free','Domain, business email and a mailing address (PO box or virtual)','Agency TikTok and Instagram with a clear bio','Landing page live with a booking link','Stripe account for invoices']],
+ ['Proof',['Buy 2–3 products and film 6 spec videos for brands','Film 2–3 spec clips at local spots in Tuscaloosa or Birmingham','Cut 2–3 spec clips for creators (private samples)','Post the best spec work on the agency accounts','Add the best 3–6 videos to the landing page']],
+ ['Pipeline',['First 40 local leads (Tuscaloosa and Birmingham)','First 40 brand leads','First 20 creator leads','Warm up a separate cold-email inbox']],
+ ['Outreach',['20–30 personalized messages every weekday','Two local field days a week for walk-ins','1–2 free samples a day for the warmest replies','Update every lead status daily']],
+ ['Close and deliver',['First paid starter offer','Onboard with the checklist and collect claims and access','Deliver, report real results, propose the retainer','Second paying client by day 30']]];
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'$'+Math.round(n||0).toLocaleString('en-US');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const daysAgo=s=>{if(!s)return 1e9;const [y,m,d]=s.split('-').map(Number);const t=new Date(y,m-1,d);return (new Date()-t)/864e5};
+const segOf=l=>SEG[l.segment]?l.segment:'brand';
+const val=l=>Number(l.value)||(l.status==='retainer'?SEG[segOf(l)].ret:SEG[segOf(l)].start);
+const signed=l=>l.status==='starter'||l.status==='retainer';
+const LS='agencyhq.leads.v1',LC='agencyhq.check.v1',LP='agencyhq.plan.v1';
+const lsGet=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let leads=lsGet(LS,[]),done=lsGet(LC,{}),mode='connecting',db=null,cur=null;
+let filt={seg:'all',city:'',q:''};
+let plan=lsGet(LP,{brand:[2,2500],local:[3,1000],creator:[2,1000],reply:5,call:40,close:30});
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2600)}
+function setMode(m){mode=m;$('#sync').textContent=m==='cloud'?'Synced. Changes save automatically and Claude can read your pipeline.':m==='browser'?'Saving in this browser only. Open this page on claude.ai while signed in to sync.':'Connecting…'}
+
+function renderTop(){
+ const s=leads.filter(signed),mrr=s.reduce((a,l)=>a+val(l),0);
+ $('#mrr').textContent=money(mrr);
+ const scale=Math.max(GOAL,mrr);
+ $('#mbar').innerHTML=s.map(l=>`<i style="width:${val(l)/scale*100}%;background:${SEG[segOf(l)].color}" title="${esc(l.brand)}"></i>`).join('')+`<span class="goal" style="right:${(1-GOAL/scale)*100}%"></span>`;
+ $('#mleg').innerHTML=s.length?s.map(l=>`<span><span class="dot" style="background:${SEG[segOf(l)].color}"></span><b>${esc(l.brand)}</b> ${money(val(l))}</span>`).join(''):'<span>No clients signed yet. First target: 2 paying clients by day 30.</span>';
+ const open=leads.filter(l=>!signed(l)&&l.status!=='lost'&&l.status!=='opted_out');
+ const wk=leads.filter(l=>daysAgo(l.last_touch)<7).length;
+ const calls=leads.filter(l=>l.status==='call_booked').length;
+ const figs=[[open.length,'Open leads'],[wk,'Touched in last 7 days'],[calls,'Calls booked'],[s.length,'Paying clients'],[money(Math.max(0,GOAL-mrr)),'Left to goal']];
+ $('#figs').innerHTML=figs.map(f=>`<div><b>${esc(f[0])}</b><span>${f[1]}</span></div>`).join('');
+}
+function renderBoard(){
+ const cities=[...new Set(leads.map(l=>l.city).filter(Boolean))].sort();
+ const cs=$('#city');const keep=cs.value;
+ cs.innerHTML='<option value="">All cities</option>'+cities.map(c=>`<option>${esc(c)}</option>`).join('');cs.value=cities.includes(keep)?keep:'';filt.city=cs.value;
+ const q=filt.q.toLowerCase();
+ const vis=leads.filter(l=>(filt.seg==='all'||segOf(l)===filt.seg)&&(!filt.city||l.city===filt.city)&&(!q||[l.brand,l.category,l.observation,l.notes,l.city].join(' ').toLowerCase().includes(q)));
+ $('#board').innerHTML=COLS.map(([name,sts])=>{
+  const items=vis.filter(l=>sts.includes(l.status||'new'));
+  return `<div class="col"><h3>${name}<span>${items.length}</span></h3>${items.length?items.map(card).join(''):`<div class="empty">${leads.length?'Nothing here yet.':'No leads yet. Add one, or ask Claude to load the lead lists.'}</div>`}</div>`}).join('');
+ const lost=vis.filter(l=>l.status==='lost'||l.status==='opted_out');
+ $('#closed').textContent=lost.length?`${lost.length} lost or opted out (hidden). Search by name to find one.`:'';
+ if(q)lost.length&&($('#closed').textContent+=' '+lost.map(l=>l.brand).join(', '));
+}
+function card(l){const s=segOf(l);return `<button class="card" data-id="${esc(l.id)}"><span class="tag t-${s}">${SEG[s].short}</span><b>${esc(l.brand)}</b><span class="meta">${esc([l.category,l.city].filter(Boolean).join(', '))}</span>${l.observation?`<span class="obs">${esc(l.observation)}</span>`:''}${l.next_step?`<span class="next">Next: ${esc(l.next_step)}</span>`:''}</button>`}
+
+function renderPlan(){
+ const segs=['brand','local','creator'];
+ $('#prows').innerHTML=segs.map(s=>`<div class="prow"><div><span class="tag t-${s}">${SEG[s].short}</span> <b>${SEG[s].label}</b></div><div class="step"><button data-s="${s}" data-d="-1" aria-label="Fewer ${SEG[s].label}">−</button><output>${plan[s][0]}</output><button data-s="${s}" data-d="1" aria-label="More ${SEG[s].label}">+</button></div><label class="price">$<input type="number" min="0" step="50" data-p="${s}" value="${plan[s][1]}" aria-label="${SEG[s].label} price per month">/mo</label></div>`).join('');
+ const f=[['reply','Reply rate to personalized outreach','%'],['call','Replies that book a call','%'],['close','Calls that become paying clients','%']];
+ $('#frows').innerHTML=f.map(([k,t])=>`<div class="prow"><span>${t}</span><label class="price"><input type="number" min="1" max="100" data-f="${k}" value="${plan[k]}" aria-label="${t}">%</label></div>`).join('');
+ calcPlan();
+}
+function calcPlan(){
+ const segs=['brand','local','creator'];
+ const tot=segs.reduce((a,s)=>a+plan[s][0]*plan[s][1],0),n=segs.reduce((a,s)=>a+plan[s][0],0);
+ $('#ptotal').textContent=money(tot)+'/mo';
+ $('#psub').textContent=`${money(tot*12)} a year from ${n} client${n===1?'':'s'}, before costs and taxes. ${tot>=GOAL?'Meets':'Below'} the $10,000/month goal.`;
+ const scale=Math.max(GOAL,tot);
+ $('#pbar').innerHTML=segs.map(s=>`<i style="width:${plan[s][0]*plan[s][1]/scale*100}%;background:${SEG[s].color}"></i>`).join('')+`<span class="goal" style="right:${(1-GOAL/scale)*100}%"></span>`;
+ $('#pleg').innerHTML=segs.map(s=>`<span><span class="dot" style="background:${SEG[s].color}"></span>${SEG[s].short} ${money(plan[s][0]*plan[s][1])}</span>`).join('');
+ const p=plan.reply/100*plan.call/100*plan.close/100;
+ const per=p>0?Math.ceil(1/p):0;
+ $('#psay').textContent=per?`At these rates, each new client takes about ${per.toLocaleString('en-US')} personalized messages. Landing all ${n} within 3 months means about ${Math.ceil(per*n/13).toLocaleString('en-US')} messages a week, or fewer if walk-ins and referrals close faster.`:'';
+ lsSet(LP,plan);
+}
+function renderLaunch(){
+ let all=0,d=0;
+ $('#phases').innerHTML=PHASES.map(([name,items],pi)=>{
+  const k=items.map((t,i)=>`p${pi}i${i}`);const dn=k.filter(x=>done[x]).length;all+=k.length;d+=dn;
+  return `<div class="phase"><h3>${name}<span>${dn} of ${k.length}</span></h3>${items.map((t,i)=>`<label class="check${done[k[i]]?' done':''}"><input type="checkbox" data-k="${k[i]}"${done[k[i]]?' checked':''}><span>${esc(t)}</span></label>`).join('')}</div>`}).join('');
+ $('#lprog').style.width=(all?d/all*100:0)+'%';
+}
+function render(){renderTop();renderBoard()}
+
+async function saveLead(l){
+ l.updated=today();
+ const i=leads.findIndex(x=>x.id===l.id);if(i<0)leads.push(l);else leads[i]=l;render();
+ if(mode==='cloud'&&db){try{await db.collection('leads').doc(l.id).set(l)}catch(e){toast('Could not save. Try again.')}}else lsSet(LS,leads);
+}
+async function delLead(id){
+ leads=leads.filter(l=>l.id!==id);render();
+ if(mode==='cloud'&&db){try{await db.collection('leads').doc(id).delete()}catch(e){toast('Could not delete.')}}else lsSet(LS,leads);
+}
+async function saveDone(){if(mode==='cloud'&&db){try{await db.doc('state/checklist').set({done})}catch(e){toast('Could not save checklist.')}}else lsSet(LC,done)}
+
+const FIELDS=['segment','status','brand','category','city','website','est_monthly_sales','tiktok','instagram','observation','contact_name','contact_channel','contact_detail','value','last_touch','next_step','notes'];
+$('#f-status').innerHTML=Object.entries(STAT).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+function openLead(l){
+ cur=l?{...l}:{id:'l'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),segment:filt.seg==='all'?'local':filt.seg,status:'new'};
+ FIELDS.forEach(f=>{$('#f-'+f).value=cur[f]??''});
+ $('#dtitle').textContent=l?l.brand:'New lead';$('#ddel').hidden=!l;$('#aiout').value='';
+ const links=['website','tiktok','instagram','contact_detail'].map(k=>cur[k]).filter(u=>/^https:\/\//.test(u||''));
+ $('#dlinks').innerHTML=links.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https:\/\/(www\.)?/,''))}</a>`).join('');
+ $('#dlg').showModal();
+}
+function readForm(){FIELDS.forEach(f=>{cur[f]=$('#f-'+f).value.trim()});if(cur.value)cur.value=Number(cur.value);return cur}
+
+document.addEventListener('click',e=>{
+ const c=e.target.closest('.card');if(c){openLead(leads.find(l=>l.id===c.dataset.id));return}
+ const ch=e.target.closest('.chip');if(ch){filt.seg=ch.dataset.seg;document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b===ch));renderBoard();return}
+ const st=e.target.closest('.step button');if(st){const s=st.dataset.s;plan[s][0]=Math.max(0,Math.min(30,plan[s][0]+Number(st.dataset.d)));st.parentNode.querySelector('output').textContent=plan[s][0];calcPlan()}
+});
+$('#city').addEventListener('change',e=>{filt.city=e.target.value;renderBoard()});
+$('#q').addEventListener('input',e=>{filt.q=e.target.value;renderBoard()});
+$('#add').addEventListener('click',()=>openLead(null));
+$('#dclose').addEventListener('click',()=>$('#dlg').close());
+$('#lf').addEventListener('submit',e=>e.preventDefault());
+$('#dsave').addEventListener('click',()=>{const l=readForm();if(!l.brand){toast('Add a name first.');return}saveLead(l);$('#dlg').close();toast('Saved')});
+$('#dtouch').addEventListener('click',()=>{const l=readForm();if(!l.brand){toast('Add a name first.');return}l.last_touch=today();if(l.status==='new'||l.status==='drafted')l.status='contacted';saveLead(l);$('#dlg').close();toast('Marked as contacted today')});
+$('#ddel').addEventListener('click',()=>{if($('#ddel').dataset.arm){delLead(cur.id);$('#dlg').close();delete $('#ddel').dataset.arm;$('#ddel').textContent='Delete';toast('Deleted')}else{$('#ddel').dataset.arm=1;$('#ddel').textContent='Tap again to delete'}});
+$('#dlg').addEventListener('close',()=>{delete $('#ddel').dataset.arm;$('#ddel').textContent='Delete'});
+document.addEventListener('input',e=>{
+ const p=e.target.dataset.p;if(p){plan[p][1]=Math.max(0,Number(e.target.value)||0);calcPlan()}
+ const f=e.target.dataset.f;if(f){plan[f]=Math.max(1,Math.min(100,Number(e.target.value)||1));calcPlan()}
+});
+document.addEventListener('change',e=>{const k=e.target.dataset.k;if(k){done[k]=e.target.checked;if(!e.target.checked)delete done[k];renderLaunch();saveDone()}});
+
+const RULES=`You write cold outreach for a one-person short-form video studio in Alabama that serves three segments.
+Offers: online brands (TikTok Shop/Shopify) get a free sample video, then a $1,500 pilot of 10 videos with hook testing. Local businesses in Tuscaloosa and Birmingham get a free 15-second clip filmed on site, then a $500 starter month of 8 videos. Creators get a free clip cut from their own long video, then 12 clips a month for $600.
+Rules: personalize with the observation; lead with the free sample, not the price; never invent results, clients or numbers (samples are "spec work"); no pressure or false urgency. DMs under 60 words; emails under 120 words and end with: [Your name], [Agency], [website], [mailing address], and the line: Not interested? Reply "no" and I won't email again. For a walk-in, write 3 short talking points instead of a message.
+Output plain text only: the first message labeled by channel, then a day-3 follow-up of one or two sentences. Use [Your name] and [Agency] as placeholders.`;
+let aiCtl=null;
+$('#aigo').addEventListener('click',async()=>{
+ const l=readForm();const out=$('#aiout');
+ const use=window.claude?.use;const sample=use?await use('sample'):null;
+ if(!sample){out.value='';toast('Claude drafting is not available in this view.');$('#aibox').hidden=true;return}
+ aiCtl?.abort();aiCtl=new AbortController();out.value='Thinking…';
+ const lead=`Segment: ${SEG[segOf(l)].label}\nName: ${l.brand}\nCategory: ${l.category||'unknown'}\nCity: ${l.city||'n/a'}\nObservation: ${l.observation||'none recorded'}\nContact name: ${l.contact_name||'unknown'}\nChannel: ${l.contact_channel||'best fit for the segment'}`;
+ try{const r=await sample(RULES+'\n\nLead:\n'+lead,{signal:aiCtl.signal,cache:false,onText:({text})=>{out.value=text}});out.value=r.text}
+ catch(err){if(err?.name==='AbortError')return;out.value='';toast(err?.code==='rate_limited'?'Claude is busy. Try again in a minute.':err?.code==='not_granted'?'Claude drafting was not allowed.':'Could not draft right now.');if(err?.code==='not_granted')$('#aibox').hidden=true}
+});
+$('#aicopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#aiout').value);toast('Copied')}catch(e){$('#aiout').select();toast('Select the text and copy it')}});
+
+function route(){const v=(location.hash.slice(1)||'pipeline');const ok=['pipeline','plan','launch'].includes(v)?v:'pipeline';document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+ok);document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===ok)&&a.setAttribute('aria-current','page'))}
+window.addEventListener('hashchange',route);
+route();render();renderPlan();renderLaunch();setMode('connecting');
+
+(async()=>{
+ const use=window.claude?.use;if(!use){setMode('browser');return}
+ const timer=setTimeout(()=>{if(mode==='connecting')setMode('browser')},10000);
+ try{db=await use('db')}catch(e){db=null}
+ if(!db){clearTimeout(timer);setMode('browser');return}
+ db.collection('leads').onSnapshot(snap=>{clearTimeout(timer);leads=snap.docs.map(d=>({...d.data(),id:d.id}));setMode('cloud');render()},()=>{clearTimeout(timer);if(mode!=='cloud')setMode('browser')});
+ db.doc('state/checklist').onSnapshot(s=>{done=s.exists?{...(s.data().done||{})}:{};renderLaunch()},()=>{});
+})();
+}
+</script>
+</body>
+</html>

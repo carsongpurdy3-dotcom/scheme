@@ -19,7 +19,7 @@ per hour worked. **Shift time toward the segment with the best revenue per hour.
 ## Phase 0: setup (days 1–3)
 - [ ] Pick the **agency name** and check it's free (see `ops/business-setup.md`).
 - [x] Product categories for online brands: beauty/skincare, home/kitchen.
-- [ ] Set the **city/region** for local outreach in `BUSINESS_PLAN.md`.
+- [x] Local market: Tuscaloosa and Birmingham, AL.
 - [ ] Domain, business email and mailing address.
 - [ ] Agency TikTok and Instagram accounts. The bio says who you help and links to the site.
 - [ ] Put the landing page live (`site/index.html`) with a booking link (Calendly free plan).

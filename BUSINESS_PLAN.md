@@ -37,6 +37,9 @@ updates the "Decisions log" when a decision is made.
 - Be concrete: give next actions, tools with prices, scripts and templates.
 
 ## Chosen path
+**Working name: Half Second Studio** (after the half-second hook that stops a scroll).
+Shortlist and checks in `brand/name-shortlist.md`. Not yet registered.
+
 **A short-form video and social media agency with three client segments.** The
 founder sells, films, edits and uses AI tools. All three segments need a steady
 stream of short-form video, so one production engine serves them all. The brand is
@@ -53,6 +56,7 @@ one studio, with a separate offer and outreach approach for each segment.
 - **Role:** the biggest deals. 3–4 clients could reach the income goal alone.
 
 ### Segment B: local businesses
+- **Market: Tuscaloosa and Birmingham, Alabama** (walk-ins and local DMs).
 - **Who:** businesses with good margins and visual services: med spas, salons and
   barbers, gyms and studios, restaurants, dentists, home services (remodeling,
   landscaping, detailing).
@@ -86,8 +90,9 @@ one studio, with a separate offer and outreach approach for each segment.
   $1,000 + 2 creators × $1,000 = **$10,000/month** (about $120k/year before costs).
 
 ### Still to decide
-- Agency name, the founder's city/region for local outreach, final pricing after the
-  first sales calls, lead tools.
+- Confirm the name: check halfsecondstudio.com on a registrar, social handles, USPTO
+  (Classes 35 and 41) and the Alabama business registry. Then final pricing after
+  the first sales calls, and lead tools.
 
 ## Status
 - Phase: **Launch prep** (Dec 2026). Agent team and launch kit are ready; next is Phase 0 in `playbook/LAUNCH.md` (name, categories, accounts, site).
@@ -107,3 +112,5 @@ one studio, with a separate offer and outreach approach for each segment.
 - 2026-12-09: **Expanded to three client segments: online brands, local businesses
   and creators**, under one agency brand with one production system. Re-evaluate
   focus after 30–45 days using close rate and margin.
+- 2026-12-09: **Local market set: Tuscaloosa and Birmingham, AL.**
+- 2026-12-09: **Working name: Half Second Studio.** Pending domain and trademark checks.
